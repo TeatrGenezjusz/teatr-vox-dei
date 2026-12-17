@@ -1113,59 +1113,33 @@
               </div>
             </div>
 
-            <!-- Prawa strona: karta z numerem konta IBAN i przyciskiem kopiowania -->
+            <!-- Prawa strona: informacja o wsparciu bez numeru konta -->
             <div class="lg:col-span-6">
               <div class="rounded-2xl border-2 border-gold-400/50 bg-wine-950/90 p-6 shadow-gold-ring sm:p-8">
-                <div class="flex items-center justify-between border-b border-gold-400/20 pb-3.5">
+                <div class="border-b border-gold-400/20 pb-3.5">
                   <span class="font-display text-sm font-bold tracking-wider text-gold-300 uppercase">
-                    Dane do dobrowolnej wpłaty
+                    Jak można nas wesprzeć
                   </span>
-                  <span class="text-xs text-parchment-200/70">Przelew tradycyjny / BLIK na konto</span>
                 </div>
 
-                <!-- WSKAZÓWKA: Uzupełnij poniżej prawdziwą nazwę odbiorcy i prawdziwy 26-cyfrowy numer rachunku -->
-                <div class="mt-5 space-y-4">
-                  <div>
-                    <div class="text-xs font-semibold tracking-wider text-parchment-200/70 uppercase">Odbiorca przelewu</div>
-                    <div class="mt-1 font-serif text-xl font-bold text-parchment-50 sm:text-2xl">
-                      VOX DEI — TEATR GENEZJUSZ
-                    </div>
-                  </div>
-
-                  <div>
-                    <div class="text-xs font-semibold tracking-wider text-parchment-200/70 uppercase">Numer konta (PLN / IBAN)</div>
-                    <div class="mt-1.5 flex flex-col gap-3 rounded-xl border border-gold-400/35 bg-wine-900/90 p-3.5 sm:flex-row sm:items-center sm:justify-between">
-                      <code id="bankAccountNumber" class="font-mono text-base font-bold tracking-wider text-gold-300 sm:text-lg">
-                        PL 00 1020 0000 0000 0000 0000 0000
-                      </code>
-                      <button
-                        id="copyAccountBtn"
-                        type="button"
-                        onclick="copyBankAccount()"
-                        class="inline-flex shrink-0 items-center justify-center gap-1.5 rounded-lg border border-gold-300/80 bg-gold-400 px-3.5 py-2 text-xs font-bold text-wine-950 transition hover:bg-gold-300"
-                      >
-                        <svg class="h-4 w-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
-                          <path stroke-linecap="round" stroke-linejoin="round" d="M8 16H6a2 2 0 01-2-2V6a2 2 0 012-2h8a2 2 0 012 2v2m-6 12h8a2 2 0 002-2v-8a2 2 0 00-2-2h-8a2 2 0 00-2 2v8a2 2 0 002 2z"/>
-                        </svg>
-                        <span id="copyAccountBtnText">Kopiuj numer konta</span>
-                      </button>
-                    </div>
-                    <p id="copyFeedback" role="status" aria-live="polite" class="mt-1.5 hidden text-xs font-semibold text-gold-300">
-                      ✓ Numer konta został skopiowany do schowka (bez spacji, gotowy do wklejenia w banku).
-                    </p>
-                  </div>
-
-                  <div>
-                    <div class="text-xs font-semibold tracking-wider text-parchment-200/70 uppercase">Sugerowany tytuł przelewu</div>
-                    <div class="mt-1 rounded-xl border border-gold-400/20 bg-wine-900/55 px-3.5 py-2.5 text-sm font-medium text-parchment-50">
-                      Darowizna na działalność ewangelizacyjną — Teatr Vox Dei
-                    </div>
-                  </div>
+                <div class="mt-5 space-y-4 text-sm leading-relaxed text-parchment-100/90">
+                  <p>
+                    Liczymy na modlitwę w intencji naszego zespołu oraz polecanie spektakli w parafiach, wspólnotach i duszpasterstwach.
+                  </p>
+                  <p class="text-parchment-100/80">
+                    Kwestie ewentualnego wsparcia wyjazdów i ofiar ustalamy bezpośrednio podczas kontaktu z parafią lub organizatorami — nie publikujemy na stronie numeru konta do przelewów.
+                  </p>
                 </div>
 
-                <p class="mt-5 border-t border-gold-400/20 pt-3.5 text-xs leading-relaxed text-parchment-200/75">
-                  Z całego serca dziękujemy za każdą modlitwę i materialne wsparcie naszego teatru w drodze.
-                </p>
+                <div class="mt-6 border-t border-gold-400/20 pt-5">
+                  <a
+                    href="#kontakt"
+                    class="inline-flex items-center justify-center gap-2 rounded-xl border border-gold-300/80 bg-gold-400 px-5 py-3 text-sm font-bold text-wine-950 transition hover:bg-gold-300"
+                  >
+                    <span>Skontaktuj się z nami</span>
+                    <span>→</span>
+                  </a>
+                </div>
               </div>
             </div>
 
