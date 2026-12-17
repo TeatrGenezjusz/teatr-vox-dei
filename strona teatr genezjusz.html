@@ -307,37 +307,6 @@
       font-weight: bold;
     }
 
-    /* Wsparcie / Numer konta */
-    .bank-box {
-      max-width: 720px;
-      margin: 0 auto;
-      text-align: center;
-      background: var(--surface);
-      border: 2px solid var(--gold);
-      border-radius: var(--radius);
-      padding: 32px 24px;
-      box-shadow: var(--shadow);
-    }
-    .iban {
-      font-family: 'Courier New', monospace;
-      font-size: clamp(1.05rem, 2.5vw, 1.35rem);
-      font-weight: 700;
-      letter-spacing: 1px;
-      background: var(--bg);
-      border: 1px dashed var(--gold);
-      padding: 12px 16px;
-      border-radius: 8px;
-      margin: 16px 0;
-      word-break: break-word;
-    }
-    .copy-feedback {
-      font-size: 0.88rem;
-      color: #1f6b3a;
-      font-weight: 600;
-      margin-top: 8px;
-      min-height: 20px;
-    }
-
     /* Formularz */
     form {
       display: grid;
@@ -379,7 +348,7 @@
 
     /* Druk / PDF oferty */
     @media print {
-      header, .hero-actions, .filters, #kontakt, #wsparcie, footer, .no-print {
+      header, .hero-actions, .filters, #kontakt, footer, .no-print {
         display: none !important;
       }
       body { background: #fff; color: #000; }
@@ -411,7 +380,6 @@
           <li><a href="#spektakle">Spektakle</a></li>
           <li><a href="#gdzie-gramy">Gdzie gramy</a></li>
           <li><a href="#dla-parafii">Dla parafii</a></li>
-          <li><a href="#wsparcie">Wsparcie</a></li>
           <li><a href="#kontakt" class="btn btn-primary">Zaproś nas</a></li>
         </ul>
       </nav>
@@ -598,34 +566,8 @@
     </div>
   </section>
 
-  <!-- WSPARCIE I OFIARA -->
-  <section id="wsparcie">
-    <div class="container">
-      <div class="bank-box">
-        <span class="meta">Dobrowolna ofiara</span>
-        <h2>Wsparcie i ofiara na działalność teatru</h2>
-        <p>
-          Jeśli chcesz wesprzeć naszą posługę ewangelizacyjną (dojazdy do parafii, rekwizyty,
-          nagłośnienie i przygotowanie nowych spektakli), możesz przekazać dobrowolną darowiznę:
-        </p>
-
-        <!-- TUTAJ WPISZ PRAWDZIWE DANE DO PRZELEWU -->
-        <p style="margin-top: 14px;"><strong>Odbiorca:</strong> VOX DEI — Teatr Genezjusz (wpisz nazwę odbiorcy)</p>
-        <div class="iban" id="iban-number">00 0000 0000 0000 0000 0000 0000</div>
-        <p style="margin-bottom: 16px; color: var(--muted); font-size: 0.92rem;">
-          Tytuł przelewu: <em>Darowizna na wsparcie działalności Teatru Vox Dei</em>
-        </p>
-
-        <button type="button" class="btn btn-outline" id="copy-iban-btn">
-          Kopiuj numer konta
-        </button>
-        <div class="copy-feedback" id="copy-feedback"></div>
-      </div>
-    </div>
-  </section>
-
   <!-- KONTAKT I FORMULARZ -->
-  <section id="kontakt" class="alt">
+  <section id="kontakt">
     <div class="container">
       <div class="section-head">
         <h2>Kontakt i zaproszenia</h2>
@@ -710,21 +652,6 @@
           card.style.display = (filter === 'all' || card.dataset.category === filter) ? 'block' : 'none';
         });
       });
-    });
-
-    // Kopiowanie numeru konta
-    const copyBtn = document.getElementById('copy-iban-btn');
-    const ibanText = document.getElementById('iban-number').textContent.trim();
-    const feedback = document.getElementById('copy-feedback');
-
-    copyBtn.addEventListener('click', async () => {
-      try {
-        await navigator.clipboard.writeText(ibanText);
-        feedback.textContent = 'Numer konta został skopiowany do schowka!';
-        setTimeout(() => { feedback.textContent = ''; }, 3500);
-      } catch (err) {
-        feedback.textContent = 'Zaznacz i skopiuj numer ręcznie.';
-      }
     });
   </script>
 </body>
