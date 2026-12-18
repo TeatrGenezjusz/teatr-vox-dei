@@ -122,9 +122,19 @@
         box-shadow: none !important;
       }
       .print-only-header {
-        display: block !important;
-      }
-    }
+    display: block !important;
+  }
+
+  #dla-parafii {
+    padding: 15mm !important;
+  }
+}
+
+@media print {
+  @page {
+    margin: 0;
+  }
+}
   </style>
 </head>
 <body class="sacral-surface selection:bg-gold-400/30 selection:text-parchment-50">
