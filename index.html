@@ -815,9 +815,102 @@
         </div>
 
       </div>
-    </section>
+  </section>
 
-    <div class="gold-rule mx-auto max-w-6xl"></div>
+  <div class="gold-rule mx-auto max-w-6xl"></div>
+
+  <!-- ========================================================= -->
+  <!-- SEKCJA CASTING / DOŁĄCZ DO ZESPOŁU                        -->
+  <!-- ========================================================= -->
+  <section id="casting" class="relative mx-auto max-w-4xl px-4 py-16 sm:px-6 lg:px-8">
+    <div class="rounded-3xl border border-[#C89D54]/35 bg-[#3B0D14]/90 p-6 text-[#F3ECE0] shadow-2xl sm:p-10">
+      <div class="max-w-2xl">
+        <p class="text-xs font-semibold uppercase tracking-[0.22em] text-[#C89D54]">
+          Otwarty nabór do zespołu
+        </p>
+        <h2 class="mt-3 font-serif text-3xl font-bold text-[#F3ECE0] sm:text-4xl">
+          Dołącz do nas jako aktor
+        </h2>
+        <p class="mt-3 text-sm leading-relaxed text-[#F3ECE0]/80 sm:text-base">
+          Nie wymagamy ukończonej szkoły aktorskiej ani wieloletniego doświadczenia. Szukamy osób otwartych, zaangażowanych i chcących poprzez teatr przybliżać innych do Boga.
+        </p>
+      </div>
+
+      <form action="https://api.web3forms.com/submit" method="POST" id="casting-form" class="mt-8 grid grid-cols-1 gap-5 sm:grid-cols-2">
+  <input type="hidden" name="access_key" value="dfea9bd2-c67c-4948-911a-728d4e616a8b">
+  <input type="hidden" name="subject" value="Nowe zgłoszenie na casting — Teatr Genezjusz">
+  <input type="hidden" name="from_name" value="Strona teatrgenezjusz.pl">
+        <div>
+          <label for="casting-imie" class="block text-xs font-medium uppercase tracking-wider text-[#F3ECE0]/80">
+            Imię i nazwisko *
+          </label>
+          <input
+            id="casting-imie"
+            name="imie"
+            type="text"
+            required
+            placeholder="np. Jan Kowalski"
+            class="mt-1.5 w-full rounded-xl border border-[#C89D54]/30 bg-black/25 px-4 py-3 text-sm text-[#F3ECE0] placeholder-[#F3ECE0]/40 outline-none transition focus:border-[#C89D54]"
+          />
+        </div>
+
+        <div>
+          <label for="casting-kontakt" class="block text-xs font-medium uppercase tracking-wider text-[#F3ECE0]/80">
+            E-mail lub telefon *
+          </label>
+          <input
+            id="casting-kontakt"
+            name="kontakt"
+            type="text"
+            required
+            placeholder="np. jan@example.com lub 600 000 000"
+            class="mt-1.5 w-full rounded-xl border border-[#C89D54]/30 bg-black/25 px-4 py-3 text-sm text-[#F3ECE0] placeholder-[#F3ECE0]/40 outline-none transition focus:border-[#C89D54]"
+          />
+        </div>
+
+        <div class="sm:col-span-2">
+          <label for="casting-miasto" class="block text-xs font-medium uppercase tracking-wider text-[#F3ECE0]/80">
+            Miasto / okolica i gotowość do dojazdów *
+          </label>
+          <input
+            id="casting-miasto"
+            name="miasto"
+            type="text"
+            required
+            placeholder="np. Łódź i okolice"
+            class="mt-1.5 w-full rounded-xl border border-[#C89D54]/30 bg-black/25 px-4 py-3 text-sm text-[#F3ECE0] placeholder-[#F3ECE0]/40 outline-none transition focus:border-[#C89D54]"
+          />
+        </div>
+
+        <div class="sm:col-span-2">
+          <label for="casting-opis" class="block text-xs font-medium uppercase tracking-wider text-[#F3ECE0]/80">
+            Kilka słów o sobie (doświadczenie opcjonalne)
+          </label>
+          <textarea
+            id="casting-opis"
+            name="opis"
+            rows="4"
+            placeholder="Napisz krótko, dlaczego chcesz dołączyć do zespołu..."
+            class="mt-1.5 w-full rounded-xl border border-[#C89D54]/30 bg-black/25 px-4 py-3 text-sm text-[#F3ECE0] placeholder-[#F3ECE0]/40 outline-none transition focus:border-[#C89D54]"
+          ></textarea>
+        </div>
+
+        <div class="sm:col-span-2 flex flex-col gap-4 sm:flex-row sm:items-center sm:justify-between">
+          <button
+            type="submit"
+            class="inline-flex items-center justify-center rounded-full bg-[#C89D54] px-8 py-3 text-sm font-semibold text-[#2A080D] transition hover:bg-[#d6b06c] cursor-pointer"
+          >
+            Wyślij zgłoszenie na casting
+          </button>
+          <p id="casting-status" class="hidden text-sm text-[#C89D54]">
+            Otwieram program pocztowy z gotową wiadomością...
+          </p>
+        </div>
+      </form>
+    </div>
+  </section>
+
+  <div class="gold-rule mx-auto max-w-6xl"></div>
 
     <!-- =================================================================== -->
     <!-- 5. GDZIE GRAMY (TRASA I ZREALIZOWANE WYSTĘPY)                       -->
@@ -1215,6 +1308,7 @@
                 <input type="hidden" name="access_key" value="13542266-56ce-423f-b460-2c92f3359c88" />
                 <input type="hidden" name="subject" value="Nowe zaproszenie spektaklu — VOX DEI Teatr Genezjusz" />
                 <input type="hidden" name="from_name" value="Strona VOX DEI — Teatr Genezjusz" />
+                <input type="hidden" name="redirect" value="https://teatrgenezjusz.pl/">
                 <!-- Zabezpieczenie antyspamowe (honeypot) -->
                 <input type="checkbox" name="botcheck" class="hidden" style="display:none;" tabindex="-1" autocomplete="off" />
 
