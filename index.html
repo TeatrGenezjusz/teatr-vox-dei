@@ -1658,30 +1658,31 @@
   <!-- LEKKI VANILLA JS (MENU MOBILNE, FILTRY, MODAL, KOPIOWANIE, WEB3FORMS) -->
   <!-- ===================================================================== -->
   <script>
-    // 1. Dane szczegółowe spektakli do modala
-    const showsCatalog = {
-      'Pasja': {
-        badge: 'Wielki Post i Pasja',
-        title: '„Pasja”',
-        subtitle: 'Skupione misterium pasyjne łączące słowo, ciszę i nastrojowe światło',
-        description:
-          'To poruszająca historia ostatnich dni życia Jezusa Chrystusa – Jego cierpienia, drogi krzyżowej, śmierci na krzyżu i chwalebnego Zmartwychwstania. Opowieść o bezgranicznej miłości, ofierze i zwycięstwie nad śmiercią.',
-        duration: 'ok. 70 minut (bez przerwy, podzielone na 3 akty)',
-        audience: 'Dorośli, młodzież (15+), wspólnoty parafialne',
-        occasion: 'Wielki Post, rekolekcje wielkopostne, piątki po Drodze Krzyżowej, Niedziela Palmowa',
-        outline: [
-          'AKT I: Nauczanie Jezusa – szkoła bliskości i wierności przed godziną próby.',
-          'AKT II: Ogród Oliwny i pojmanie Jezusa – lęk, zdrada i moment, w którym zaczyna się ciężar wyroków.',
-          'AKT III: Droga krzyżowa i śmierć – cisza Wielkiego Piątku, ból i ślady łaski na szlaku.',
-          'AKT IV: Zmartwychwstanie – pęknięcie ciemności i światło wielkanocnego poranka.'
-        ],
-        tech: [
-          'Przestrzeń gry: ok. 4 × 3 m przed prezbiterium lub w wyznaczonej strefie nawy.',
-          'Czas przyjazdu i przygotowania: ok. 90 minut przed rozpoczęciem.',
-          'Warunki techniczne: dostosowanie do przestrzeni świątyni (do uzgodnienia z parafią).'
-        ]
+    // 1. Dane szczegółowe spektakli do modala (z kolorami kategorii)
+    const modalThemeStyles = {
+      'wielki-post': {
+        bar: 'bg-purple-900',
+        badge: 'bg-purple-900 text-parchment-50',
+        accentText: 'text-purple-900',
+        border: 'border-purple-900/25',
       },
+      'boze-narodzenie': {
+        bar: 'bg-blue-950',
+        badge: 'bg-blue-950 text-parchment-50',
+        accentText: 'text-blue-950',
+        border: 'border-blue-950/25',
+      },
+      'rekolekcje': {
+        bar: 'bg-red-900',
+        badge: 'bg-red-900 text-parchment-50',
+        accentText: 'text-red-900',
+        border: 'border-red-900/25',
+      },
+    };
+
+    const showsCatalog = {
       'sen': {
+        theme: 'boze-narodzenie',
         badge: 'Boże Narodzenie i Jasełka',
         title: '„Miałem taki sen”',
         subtitle: 'Poruszająca opowieść o zagubieniu, spotkaniu i nadziei w drodze',
@@ -1702,47 +1703,8 @@
           'Warunki techniczne: dostosowanie do przestrzeni świątyni (do uzgodnienia z parafią).'
         ]
       },
-      'glos-z-pustyni': {
-        badge: 'Rekolekcje i Ewangelizacja',
-        title: '„Głos z Pustyni — Powrót do Źródła”',
-        subtitle: 'Spektakl rekolekcyjny o zatrzymaniu w biegu i słuchaniu Słowa Bożego',
-        description:
-          'Kameralna opowieść o człowieku przytłoczonym nadmiarem spraw i bodźców, który w ciszy pustyni na nowo uczy się słuchać głosu Boga. Spektakl stanowi naturalne wprowadzenie do wieczornej adoracji Najświętszego Sakramentu lub spowiedzi rekolekcyjnej.',
-        duration: 'ok. 50 minut',
-        audience: 'Dorośli, młodzież (15+), kandydaci do bierzmowania',
-        occasion: 'Rekolekcje parafialne, dni skupienia, wieczory uwielbienia i czuwania',
-        outline: [
-          'Obraz I: Zgiełk codzienności i zagłuszone pytania o sens życia.',
-          'Obraz II: Wyjście na pustynię — spotkanie z Pismem Świętym i własnym sumieniem.',
-          'Obraz III: Powrót z odnowionym sercem — płynne przejście do modlitwy w kościele.'
-        ],
-        tech: [
-          'Przestrzeń gry: ok. 3,5 × 3 m w kościele lub kaplicy.',
-          'Czas przygotowania: ok. 75 minut.',
-          'Warunki techniczne: dostosowanie do przestrzeni świątyni (do uzgodnienia z parafią).'
-        ]
-      },
-      'dom-ojca': {
-        badge: 'Rekolekcje i Ewangelizacja',
-        title: '„Dom Ojca — Przypowieść o Przebaczeniu”',
-        subtitle: 'Poruszająca inscenizacja o miłosierdziu, pojednaniu i powrocie do domu',
-        description:
-          'Inscenizacja inspirowana 15. rozdziałem Ewangelii wg św. Łukasza. Ukazuje dramat odejścia, gorycz samotności oraz bezwarunkową miłość Ojca, który wychodzi naprzeciw każdego z nas — zarówno młodszego, jak i starszego syna.',
-        duration: 'ok. 45 minut',
-        audience: 'Rodziny, młodzież, dorośli, wspólnoty parafialne',
-        occasion: 'Rekolekcje, Niedziela Miłosierdzia Bożego, odpusty parafialne, spotkania rodzinne',
-        outline: [
-          'Akt I: Odejście z domu i złudzenie wolności bez Boga i bliskich.',
-          'Akt II: Moment opamiętania — decyzja o powrocie i słowa skruchy.',
-          'Akt III: Uczta Miłosierdzia — wezwanie do pojednania w naszych rodzinach.'
-        ],
-        tech: [
-          'Przestrzeń gry: ok. 4 × 3 m (kościół lub salka parafialna).',
-          'Czas przygotowania: ok. 75 minut.',
-          'Warunki techniczne: dostosowanie do przestrzeni świątyni (do uzgodnienia z parafią).'
-        ]
-      },
-       'pokój': {
+      'pokoj-ludziom-dobrej-woli': {
+        theme: 'boze-narodzenie',
         badge: 'Boże Narodzenie i Jasełka',
         title: '„Pokój ludziom dobrej woli”',
         subtitle: 'Poruszająca opowieść o zagubieniu, spotkaniu i nadziei w drodze',
@@ -1763,7 +1725,72 @@
           'Warunki techniczne: dostosowanie do przestrzeni świątyni oraz oprawy wokalnej chóru lub scholi (do uzgodnienia z parafią).'
         ]
       },
+      'Pasja': {
+        theme: 'wielki-post',
+        badge: 'Wielki Post i Pasja',
+        title: '„Pasja”',
+        subtitle: 'Skupione misterium pasyjne łączące słowo, ciszę i nastrojowe światło',
+        description:
+          'To poruszająca historia ostatnich dni życia Jezusa Chrystusa – Jego cierpienia, drogi krzyżowej, śmierci na krzyżu i chwalebnego Zmartwychwstania. Opowieść o bezgranicznej miłości, ofierze i zwycięstwie nad śmiercią.',
+        duration: 'ok. 70 minut (bez przerwy, podzielone na 3 akty)',
+        audience: 'Dorośli, młodzież (15+), wspólnoty parafialne',
+        occasion: 'Wielki Post, rekolekcje wielkopostne, piątki po Drodze Krzyżowej, Niedziela Palmowa',
+        outline: [
+          'AKT I: Nauczanie Jezusa – szkoła bliskości i wierności przed godziną próby.',
+          'AKT II: Ogród Oliwny i pojmanie Jezusa – lęk, zdrada i moment, w którym zaczyna się ciężar wyroków.',
+          'AKT III: Droga krzyżowa i śmierć – cisza Wielkiego Piątku, ból i ślady łaski na szlaku.',
+          'AKT IV: Zmartwychwstanie – pęknięcie ciemności i światło wielkanocnego poranka.'
+        ],
+        tech: [
+          'Przestrzeń gry: ok. 4 × 3 m przed prezbiterium lub w wyznaczonej strefie nawy.',
+          'Czas przyjazdu i przygotowania: ok. 90 minut przed rozpoczęciem.',
+          'Warunki techniczne: dostosowanie do przestrzeni świątyni (do uzgodnienia z parafią).'
+        ]
+      },
+      'glos-z-pustyni': {
+        theme: 'rekolekcje',
+        badge: 'Rekolekcje i Ewangelizacja',
+        title: '„Głos z Pustyni — Powrót do Źródła”',
+        subtitle: 'Spektakl rekolekcyjny o zatrzymaniu w biegu i słuchaniu Słowa Bożego',
+        description:
+          'Kameralna opowieść o człowieku przytłoczonym nadmiarem spraw i bodźców, który w ciszy pustyni na nowo uczy się słuchać głosu Boga. Spektakl stanowi naturalne wprowadzenie do wieczornej adoracji Najświętszego Sakramentu lub spowiedzi rekolekcyjnej.',
+        duration: 'ok. 50 minut',
+        audience: 'Dorośli, młodzież (15+), kandydaci do bierzmowania',
+        occasion: 'Rekolekcje parafialne, dni skupienia, wieczory uwielbienia i czuwania',
+        outline: [
+          'Obraz I: Zgiełk codzienności i zagłuszone pytania o sens życia.',
+          'Obraz II: Wyjście na pustynię — spotkanie z Pismem Świętym i własnym sumieniem.',
+          'Obraz III: Powrót z odnowionym sercem — płynne przejście do modlitwy w kościele.'
+        ],
+        tech: [
+          'Przestrzeń gry: ok. 3,5 × 3 m w kościele lub kaplicy.',
+          'Czas przygotowania: ok. 75 minut.',
+          'Warunki techniczne: dostosowanie do przestrzeni świątyni (do uzgodnienia z parafią).'
+        ]
+      },
+      'dom-ojca': {
+        theme: 'rekolekcje',
+        badge: 'Rekolekcje i Ewangelizacja',
+        title: '„Dom Ojca — Przypowieść o Przebaczeniu”',
+        subtitle: 'Poruszająca inscenizacja o miłosierdziu, pojednaniu i powrocie do domu',
+        description:
+          'Inscenizacja inspirowana 15. rozdziałem Ewangelii wg św. Łukasza. Ukazuje dramat odejścia, gorycz samotności oraz bezwarunkową miłość Ojca, który wychodzi naprzeciw każdego z nas — zarówno młodszego, jak i starszego syna.',
+        duration: 'ok. 45 minut',
+        audience: 'Rodziny, młodzież, dorośli, wspólnoty parafialne',
+        occasion: 'Rekolekcje, Niedziela Miłosierdzia Bożego, odpusty parafialne, spotkania rodzinne',
+        outline: [
+          'Akt I: Odejście z domu i złudzenie wolności bez Boga i bliskich.',
+          'Akt II: Moment opamiętania — decyzja o powrocie i słowa skruchy.',
+          'Akt III: Uczta Miłosierdzia — wezwanie do pojednania w naszych rodzinach.'
+        ],
+        tech: [
+          'Przestrzeń gry: ok. 4 × 3 m (kościół lub salka parafialna).',
+          'Czas przygotowania: ok. 75 minut.',
+          'Warunki techniczne: dostosowanie do przestrzeni świątyni (do uzgodnienia z parafią).'
+        ]
+      },
     };
+    showsCatalog['pokój'] = showsCatalog['pokoj-ludziom-dobrej-woli'];
 
     // 2. Menu mobilne
     const mobileMenuBtn = document.getElementById('mobileMenuBtn');
