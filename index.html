@@ -110,7 +110,7 @@
         display: block !important;
         background: #ffffff !important;
         color: #1f070b !important;
-        padding: 0 !important;
+        padding: 15mm !important;
         margin: 0 !important;
         border: none !important;
         box-shadow: none !important;
@@ -122,19 +122,12 @@
         box-shadow: none !important;
       }
       .print-only-header {
-    display: block !important;
-  }
-
-  #dla-parafii {
-    padding: 15mm !important;
-  }
-}
-
-@media print {
-  @page {
-    margin: 0;
-  }
-}
+        display: block !important;
+      }
+      @page {
+        margin: 0;
+      }
+    }
   </style>
 </head>
 <body class="sacral-surface selection:bg-gold-400/30 selection:text-parchment-50">
@@ -145,10 +138,6 @@
   <header id="top" class="sticky top-0 z-40 border-b border-gold-400/25 bg-wine-950/92 backdrop-blur-md">
     <div class="mx-auto flex max-w-7xl items-center justify-between gap-4 px-4 py-3 sm:px-6 lg:px-8">
 
-      <!-- Logo i nazwa teatru -->
-      <!-- WSKAZÓWKA: Jeśli chcesz użyć własnego pliku graficznego logo (np. logo.jpg),
-           wrzuć go do tego samego folderu co index.html i zastąp poniższy znacznik <svg>
-           znacznikiem: <img src="logo.jpg" alt="VOX DEI — Teatr Genezjusz" class="h-full w-full object-contain"> -->
       <a href="#top" class="group flex items-center gap-3 focus:outline-none">
         <div class="flex h-11 w-11 shrink-0 items-center justify-center overflow-hidden rounded-xl border border-gold-400/45 bg-wine-900 shadow-gold-ring transition duration-300 group-hover:border-gold-300">
           <svg viewBox="0 0 64 64" class="h-8 w-8" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
@@ -173,7 +162,6 @@
         </div>
       </a>
 
-      <!-- Linki nawigacji (desktop) -->
       <nav aria-label="Nawigacja główna" class="hidden items-center gap-5 xl:flex">
         <a href="#spektakle" class="text-sm font-medium text-parchment-100/85 transition hover:text-gold-300">Spektakle</a>
         <a href="#o-teatrze" class="text-sm font-medium text-parchment-100/85 transition hover:text-gold-300">O teatrze</a>
@@ -181,10 +169,8 @@
         <a href="#dla-parafii" class="text-sm font-medium text-parchment-100/85 transition hover:text-gold-300">Dla parafii</a>
         <a href="#wsparcie" class="text-sm font-medium text-parchment-100/85 transition hover:text-gold-300">Wsparcie</a>
         <a href="#kontakt" class="text-sm font-medium text-parchment-100/85 transition hover:text-gold-300">Kontakt</a>
-        
       </nav>
 
-      <!-- Przycisk CTA + przycisk menu mobilnego -->
       <div class="flex items-center gap-2.5">
         <a
           href="#kontakt"
@@ -192,19 +178,19 @@
         >
           Zaproś nas do parafii
         </a>
-<a
-            href="https://www.instagram.com/teatrgenezjusz/"
-            target="_blank"
-            rel="noopener noreferrer"
-            aria-label="Instagram Teatru Genezjusz"
-            class="inline-flex h-9 w-9 items-center justify-center rounded-xl border border-[#C89D54]/40 bg-[#3B0D14]/60 text-[#F3ECE0] transition hover:border-[#C89D54] hover:text-[#C89D54]"
-          >
-            <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
-              <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
-              <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
-              <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
-            </svg>
-          </a>
+        <a
+          href="https://www.instagram.com/teatrgenezjusz/"
+          target="_blank"
+          rel="noopener noreferrer"
+          aria-label="Instagram Teatru Genezjusz"
+          class="inline-flex h-9 w-9 items-center justify-center rounded-xl border border-[#C89D54]/40 bg-[#3B0D14]/60 text-[#F3ECE0] transition hover:border-[#C89D54] hover:text-[#C89D54]"
+        >
+          <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+            <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
+            <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+            <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+          </svg>
+        </a>
         <button
           id="mobileMenuBtn"
           type="button"
@@ -223,14 +209,13 @@
       </div>
     </div>
 
-    <!-- Menu mobilne -->
     <div id="mobileMenu" class="hidden border-t border-gold-400/20 bg-wine-950/98 px-4 py-4 xl:hidden">
       <nav aria-label="Nawigacja mobilna" class="flex flex-col space-y-1.5">
         <a href="#spektakle" class="mobile-nav-link rounded-xl px-3.5 py-2.5 text-sm font-medium text-parchment-100 hover:bg-wine-800/70 hover:text-gold-300">Spektakle (Repertuar)</a>
         <a href="#o-teatrze" class="mobile-nav-link rounded-xl px-3.5 py-2.5 text-sm font-medium text-parchment-100 hover:bg-wine-800/70 hover:text-gold-300">O teatrze (Misja, Historia, Aktorzy)</a>
         <a href="#gdzie-gramy" class="mobile-nav-link rounded-xl px-3.5 py-2.5 text-sm font-medium text-parchment-100 hover:bg-wine-800/70 hover:text-gold-300">Gdzie gramy (Trasa i parafie)</a>
         <a href="#dla-parafii" class="mobile-nav-link rounded-xl px-3.5 py-2.5 text-sm font-medium text-parchment-100 hover:bg-wine-800/70 hover:text-gold-300">Dla parafii i organizatorów</a>
-        <a href="#wsparcie" class="mobile-nav-link rounded-xl px-3.5 py-2.5 text-sm font-medium text-parchment-100 hover:bg-wine-800/70 hover:text-gold-300">Wsparcie i ofiara (Numer konta)</a>
+        <a href="#wsparcie" class="mobile-nav-link rounded-xl px-3.5 py-2.5 text-sm font-medium text-parchment-100 hover:bg-wine-800/70 hover:text-gold-300">Wsparcie i ofiara</a>
         <a href="#kontakt" class="mobile-nav-link rounded-xl px-3.5 py-2.5 text-sm font-medium text-parchment-100 hover:bg-wine-800/70 hover:text-gold-300">Kontakt i zaproszenia</a>
       </nav>
     </div>
@@ -244,7 +229,6 @@
       <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <div class="grid items-center gap-12 lg:grid-cols-12 lg:gap-12">
 
-          <!-- Lewa kolumna: wprowadzenie, CTA i kluczowe wyróżniki -->
           <div class="lg:col-span-7">
             <div class="inline-flex items-center gap-2 rounded-full border border-gold-400/35 bg-wine-950/70 px-3.5 py-1.5 text-xs font-semibold tracking-wider text-gold-300 uppercase">
               <span>Ewangelizujący teatr objazdowy</span>
@@ -260,7 +244,6 @@
               <strong>VOX DEI — TEATR GENEZJUSZ</strong> to kameralny teatr objazdowy powołany do <strong>ewangelizowania poprzez sztukę i żywe słowo</strong>. Przyjeżdżamy do parafii w całej Polsce, by wspierać duszpasterzy i wspólnoty w przeżywaniu rekolekcji, Wielkiego Postu, Adwentu oraz świąt parafialnych — z pełnym szacunkiem dla sacrum świątyni.
             </p>
 
-            <!-- Dwa wyraźne przyciski CTA -->
             <div class="mt-8 flex flex-col gap-3.5 sm:flex-row sm:items-center">
               <a
                 href="#spektakle"
@@ -279,11 +262,10 @@
               </a>
             </div>
 
-            <!-- Kluczowe wyróżniki -->
             <dl class="mt-10 grid grid-cols-1 gap-4 border-t border-gold-400/20 pt-7 sm:grid-cols-3">
               <div class="rounded-2xl border border-gold-400/20 bg-wine-950/45 p-4">
-            <dt class="text-xs font-bold tracking-wider text-gold-400 uppercase">Forma i przestrzeń</dt>
-            <dd class="mt-1 font-serif text-lg font-semibold leading-snug text-parchment-50">Dostosowanie do świątyni</dd>
+                <dt class="text-xs font-bold tracking-wider text-gold-400 uppercase">Forma i przestrzeń</dt>
+                <dd class="mt-1 font-serif text-lg font-semibold leading-snug text-parchment-50">Dostosowanie do świątyni</dd>
               </div>
               <div class="rounded-2xl border border-gold-400/20 bg-wine-950/45 p-4">
                 <dt class="text-xs font-bold tracking-wider text-gold-400 uppercase">Zasięg wyjazdów</dt>
@@ -296,34 +278,22 @@
             </dl>
           </div>
 
-          <!-- Prawa kolumna: wierne wektorowe logo SVG VOX DEI — TEATR GENEZJUSZ -->
           <div class="lg:col-span-5">
             <div class="relative mx-auto max-w-md rounded-3xl border border-gold-400/45 bg-gradient-to-b from-wine-900/95 via-wine-800/95 to-wine-950/95 p-7 shadow-sacral sm:p-9">
-              <!-- Złote narożniki ozdobne -->
               <div aria-hidden="true" class="pointer-events-none absolute top-3.5 left-3.5 h-5 w-5 rounded-tl-sm border-t-2 border-l-2 border-gold-400/65"></div>
               <div aria-hidden="true" class="pointer-events-none absolute top-3.5 right-3.5 h-5 w-5 rounded-tr-sm border-t-2 border-r-2 border-gold-400/65"></div>
               <div aria-hidden="true" class="pointer-events-none absolute bottom-3.5 left-3.5 h-5 w-5 rounded-bl-sm border-b-2 border-l-2 border-gold-400/65"></div>
               <div aria-hidden="true" class="pointer-events-none absolute bottom-3.5 right-3.5 h-5 w-5 rounded-br-sm border-b-2 border-r-2 border-gold-400/65"></div>
 
               <div class="flex flex-col items-center text-center">
-                <!-- WSKAZÓWKA: Jeśli wolisz osadzić swój plik obrazka zamiast wektorowego SVG,
-                     wrzuć plik np. logo.jpg obok index.html i podmień poniższy blok <svg> na:
-                     <img src="logo.jpg" alt="VOX DEI — TEATR GENEZJUSZ" class="max-h-72 w-auto rounded-2xl object-contain" /> -->
                 <svg viewBox="0 0 280 250" class="h-56 w-auto sm:h-64" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Logo VOX DEI — TEATR GENEZJUSZ">
-                  <!-- Zewnętrzny i wewnętrzny gotycki ostrołuk -->
                   <path d="M68 228V116C68 74 99 47 140 16C181 47 212 74 212 116V228H68Z" stroke="#F3ECE0" stroke-width="3" stroke-linejoin="round"/>
                   <path d="M74 222V118C74 79 103 54 140 25C177 54 206 79 206 118V222H74Z" stroke="#F3ECE0" stroke-width="1.4" stroke-opacity="0.72" stroke-linejoin="round"/>
-
-                  <!-- Krzyż na szczycie łuku -->
                   <path d="M140 34V54M132 42.5H148" stroke="#C89D54" stroke-width="2.8" stroke-linecap="round"/>
-
-                  <!-- Promienie świetlne oraz trzy koncentryczne złote półkola -->
                   <g class="emblem-rays">
                     <path d="M88 134C88 105.3 111.3 82 140 82C168.7 82 192 105.3 192 134" stroke="#C89D54" stroke-width="2.3" stroke-linecap="round"/>
                     <path d="M98 134C98 110.8 116.8 92 140 92C163.2 92 182 110.8 182 134" stroke="#C89D54" stroke-width="2.3" stroke-linecap="round"/>
                     <path d="M108 134C108 116.3 122.3 102 140 102C157.7 102 172 116.3 172 134" stroke="#C89D54" stroke-width="2.3" stroke-linecap="round"/>
-
-                    <!-- Promienie rozchodzące się znad półkoli -->
                     <line x1="140" y1="75" x2="140" y2="61" stroke="#C89D54" stroke-width="2.2" stroke-linecap="round"/>
                     <line x1="123" y1="78" x2="118" y2="65" stroke="#C89D54" stroke-width="2" stroke-linecap="round"/>
                     <line x1="157" y1="78" x2="162" y2="65" stroke="#C89D54" stroke-width="2" stroke-linecap="round"/>
@@ -334,37 +304,26 @@
                     <line x1="85" y1="115" x2="77" y2="111" stroke="#C89D54" stroke-width="1.9" stroke-linecap="round"/>
                     <line x1="195" y1="115" x2="203" y2="111" stroke="#C89D54" stroke-width="1.9" stroke-linecap="round"/>
                   </g>
-
-                  <!-- Boczne kotary sceniczne spięte po bokach -->
                   <path d="M75 134H96C95 152 91 167 82 176L75 178V134Z" stroke="#C89D54" stroke-width="2.2" stroke-linejoin="round"/>
                   <path d="M81 134C82 150 80 164 76 174" stroke="#C89D54" stroke-width="1.5" stroke-linecap="round"/>
                   <path d="M75 176H85L88 214H75V176Z" stroke="#C89D54" stroke-width="2.2" stroke-linejoin="round"/>
                   <line x1="80" y1="178" x2="81" y2="213" stroke="#C89D54" stroke-width="1.4"/>
-
                   <path d="M205 134H184C185 152 189 167 198 176L205 178V134Z" stroke="#C89D54" stroke-width="2.2" stroke-linejoin="round"/>
                   <path d="M199 134C198 150 200 164 204 174" stroke="#C89D54" stroke-width="1.5" stroke-linecap="round"/>
                   <path d="M205 176H195L192 214H205V176Z" stroke="#C89D54" stroke-width="2.2" stroke-linejoin="round"/>
                   <line x1="200" y1="178" x2="199" y2="213" stroke="#C89D54" stroke-width="1.4"/>
-
-                  <!-- Uśmiechnięta maska teatralna w centrum -->
                   <path d="M114 118C114 112 125.6 108.5 140 108.5C154.4 108.5 166 112 166 118V139C166 155.5 154.4 166 140 166C125.6 166 114 155.5 114 139V118Z" fill="#3B0D14" stroke="#F3ECE0" stroke-width="2.6"/>
-                  <!-- Oczy maski -->
                   <path d="M123 130C125.5 127 130.5 127 133 130C130.5 132 125.5 132 123 130Z" fill="#F3ECE0"/>
                   <path d="M147 130C149.5 127 154.5 127 157 130C154.5 132 149.5 132 147 130Z" fill="#F3ECE0"/>
-                  <!-- Brwi -->
                   <path d="M122 124.5C125 122.5 130 122.5 133 124.5" stroke="#F3ECE0" stroke-width="1.6" stroke-linecap="round"/>
                   <path d="M147 124.5C150 122.5 155 122.5 158 124.5" stroke="#F3ECE0" stroke-width="1.6" stroke-linecap="round"/>
-                  <!-- Nos i pogodny uśmiech -->
                   <path d="M140 131V141L137.5 143" stroke="#F3ECE0" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
                   <path d="M129 148.5C133 155 147 155 151 148.5C146.5 150.5 133.5 150.5 129 148.5Z" fill="#F3ECE0" stroke="#F3ECE0" stroke-width="1.4" stroke-linejoin="round"/>
-
-                  <!-- Otwarta księga Słowa u dołu łuku -->
                   <path d="M98 190C112 183.5 129 185 140 193C151 185 168 183.5 182 190V211C168 204.5 151 206 140 214C129 206 112 204.5 98 211V190Z" fill="#3B0D14" stroke="#F3ECE0" stroke-width="2.5" stroke-linejoin="round"/>
                   <path d="M94 194L98 192V211L140 216L182 211V192L186 194V215L140 220L94 215V194Z" stroke="#F3ECE0" stroke-width="1.8" stroke-linejoin="round"/>
                   <line x1="140" y1="193" x2="140" y2="214" stroke="#F3ECE0" stroke-width="2"/>
                 </svg>
 
-                <!-- Napis VOX DEI — TEATR GENEZJUSZ z ozdobną linią i czteroramienną gwiazdką -->
                 <div class="mt-2 font-display text-3xl font-bold tracking-[0.16em] text-parchment-50 sm:text-4xl">
                   VOX DEI
                 </div>
@@ -390,7 +349,7 @@
       </div>
     </section>
 
-   <!-- =================================================================== -->
+    <!-- =================================================================== -->
     <!-- 3. SPEKTAKLE (REPERTUAR Z FILTRAMI I MODALEM SZCZEGÓŁÓW)            -->
     <!-- =================================================================== -->
     <section id="spektakle" class="parchment-surface border-y border-gold-400/45 py-16 sm:py-24">
@@ -407,7 +366,6 @@
             </p>
           </div>
 
-          <!-- Filtry kategorii -->
           <div role="group" aria-label="Filtruj spektakle według okresu lub charakteru" class="flex flex-wrap gap-2">
             <button
               type="button"
@@ -443,10 +401,9 @@
           </div>
         </div>
 
-        <!-- Kompaktowa lista wierszy (Opcja 1 / afisz) -->
         <div id="showsGrid" class="mt-10 divide-y divide-gold-500/25 overflow-hidden rounded-2xl border border-gold-500/35 bg-parchment-50 shadow-md">
 
-          <!-- 1. Boże Narodzenie / Adwent (niebieski / granat) -->
+          <!-- 1. Boże Narodzenie / Adwent -->
           <article
             data-category="boze-narodzenie"
             class="show-card flex flex-col gap-4 border-l-4 border-l-blue-900 px-5 py-5 transition hover:bg-parchment-100/80 sm:px-6 lg:flex-row lg:items-center lg:justify-between"
@@ -487,7 +444,7 @@
             </div>
           </article>
 
-          <!-- 2. Boże Narodzenie / Adwent (niebieski / granat) -->
+          <!-- 2. Boże Narodzenie / Adwent -->
           <article
             data-category="boze-narodzenie"
             class="show-card flex flex-col gap-4 border-l-4 border-l-blue-900 px-5 py-5 transition hover:bg-parchment-100/80 sm:px-6 lg:flex-row lg:items-center lg:justify-between"
@@ -513,7 +470,7 @@
             <div class="flex shrink-0 flex-wrap items-center gap-2.5">
               <button
                 type="button"
-                onclick="openShowModal('pokój')"
+                onclick="openShowModal('pokoj-ludziom-dobrej-woli')"
                 class="rounded-xl border border-wine-900 bg-wine-900 px-4 py-2 text-xs font-bold text-parchment-50 transition hover:bg-wine-800 sm:text-sm"
               >
                 Szczegóły i scenopis
@@ -528,7 +485,7 @@
             </div>
           </article>
 
-          <!-- 3. Wielki Post (fiolet) -->
+          <!-- 3. Wielki Post -->
           <article
             data-category="wielki-post"
             class="show-card flex flex-col gap-4 border-l-4 border-l-purple-800 px-5 py-5 transition hover:bg-parchment-100/80 sm:px-6 lg:flex-row lg:items-center lg:justify-between"
@@ -569,7 +526,7 @@
             </div>
           </article>
 
-          <!-- 4. Rekolekcje (czerwień / karmazyn) -->
+          <!-- 4. Rekolekcje -->
           <article
             data-category="rekolekcje"
             class="show-card flex flex-col gap-4 border-l-4 border-l-red-800 px-5 py-5 transition hover:bg-parchment-100/80 sm:px-6 lg:flex-row lg:items-center lg:justify-between"
@@ -610,7 +567,7 @@
             </div>
           </article>
 
-          <!-- 5. Rekolekcje (czerwień / karmazyn) -->
+          <!-- 5. Rekolekcje -->
           <article
             data-category="rekolekcje"
             class="show-card flex flex-col gap-4 border-l-4 border-l-red-800 px-5 py-5 transition hover:bg-parchment-100/80 sm:px-6 lg:flex-row lg:items-center lg:justify-between"
@@ -654,6 +611,7 @@
         </div>
       </div>
     </section>
+
     <!-- =================================================================== -->
     <!-- 4. O TEATRZE (MISJA EWANGELIZACYJNA, HISTORIA, AKTORZY I TWÓRCY)    -->
     <!-- =================================================================== -->
@@ -670,7 +628,6 @@
           </p>
         </div>
 
-        <!-- Podsekcja A: Misja — ewangelizowanie przez sztukę i słowo -->
         <div class="mt-10 rounded-3xl border border-gold-400/40 bg-gradient-to-br from-wine-950/90 via-wine-900/85 to-wine-950/95 p-6 shadow-sacral sm:p-10">
           <div class="grid gap-8 lg:grid-cols-12 lg:items-center">
             <div class="lg:col-span-7">
@@ -705,7 +662,6 @@
           </div>
         </div>
 
-        <!-- Podsekcja B: Historia powstania teatru -->
         <div class="mt-10 rounded-3xl border border-gold-400/35 bg-wine-950/75 p-6 shadow-sacral sm:p-10">
           <span class="inline-block rounded-full border border-gold-400/35 bg-gold-400/10 px-3 py-1 text-xs font-bold tracking-wider text-gold-300 uppercase">
             Historia powstania teatru
@@ -744,7 +700,6 @@
           </div>
         </div>
 
-        <!-- Podsekcja C: Aktorzy i twórcy (statyczne karty łatwe do uzupełnienia w kodzie) -->
         <div class="mt-12">
           <div class="flex flex-col justify-between gap-3 sm:flex-row sm:items-end">
             <div>
@@ -761,33 +716,22 @@
           </div>
 
           <div class="mx-auto mt-7 grid max-w-6xl grid-cols-1 gap-8 md:grid-cols-3">
-            <!-- Karta członka zespołu 1 -->
-            <!-- WSKAZÓWKA: Aby wstawić zdjęcie portretowe zamiast inicjałów, zamień <div class="...initials..."> na <img src="aktor1.jpg" alt="Imię Nazwisko" class="h-20 w-20 rounded-2xl border-2 border-gold-400/60 object-cover"> -->
             <article class="flex flex-col rounded-2xl border border-gold-400/35 bg-wine-950/80 p-6 shadow-sacral transition hover:border-gold-400/70">
               <div class="flex items-center gap-4">
-                <img
-  src="albert.jpg.jpeg"
-  alt="Albert Studziński"
-  class="h-16 w-16 shrink-0 rounded-xl border border-gold-400/40 object-cover object-top"
-/>
+                <img src="albert.jpg.jpeg" alt="Albert Studziński" class="h-16 w-16 shrink-0 rounded-xl border border-gold-400/40 object-cover object-top" />
                 <div>
                   <h4 class="font-serif text-2xl font-bold leading-tight text-parchment-50">Albert Studziński</h4>
                   <p class="mt-0.5 text-xs font-semibold tracking-wide text-gold-300">Założyciel • Reżyseria i aktor</p>
                 </div>
               </div>
               <p class="mt-4 text-sm leading-relaxed text-parchment-100/80">
-                 21-letni torunianin i wieczny podróżnik. Student pierwszego roku Bezpieczeństwa Wewnętrznego. Zakochany w aktorstwie i teatrze od najmłodszych lat. Swoją przygodę ze sceną rozpoczął już w szkole podstawowej, stopniowo rozwijając aktorską wszechstronność. Na swoim koncie ma role zarówno komediowe, jak i dramatyczne, wcielając się m.in. w dziadka, pastuszka, króla, alkoholika, narkomana, bezdomnego, Jezusa, prokuratora oraz diabła. Scena jest dla niego przestrzenią, w której może odkrywać różne oblicza człowieka i wyrażać siebie.
+                21-letni torunianin i wieczny podróżnik. Student pierwszego roku Bezpieczeństwa Wewnętrznego. Zakochany w aktorstwie i teatrze od najmłodszych lat. Swoją przygodę ze sceną rozpoczął już w szkole podstawowej, stopniowo rozwijając aktorską wszechstronność. Na swoim koncie ma role zarówno komediowe, jak i dramatyczne, wcielając się m.in. w dziadka, pastuszka, króla, alkoholika, narkomana, bezdomnego, Jezusa, prokuratora oraz diabła. Scena jest dla niego przestrzenią, w której może odkrywać różne oblicza człowieka i wyrażać siebie.
               </p>
             </article>
 
-            <!-- Karta członka zespołu 2 -->
             <article class="flex flex-col rounded-2xl border border-gold-400/35 bg-wine-950/80 p-6 shadow-sacral transition hover:border-gold-400/70">
               <div class="flex items-center gap-4">
-                 <img
-  src="pawel2.jpg"
-  alt="Paweł Karbowiak"
-  class="h-16 w-16 shrink-0 rounded-xl border border-gold-400/40 object-cover object-top"
-/>
+                <img src="pawel2.jpg" alt="Paweł Karbowiak" class="h-16 w-16 shrink-0 rounded-xl border border-gold-400/40 object-cover object-top" />
                 <div>
                   <h4 class="font-serif text-2xl font-bold leading-tight text-parchment-50">Paweł Karbowiak</h4>
                   <p class="mt-0.5 text-xs font-semibold tracking-wide text-gold-300">Założyciel • Reżyseria i aktor</p>
@@ -798,14 +742,9 @@
               </p>
             </article>
 
-            <!-- Karta członka zespołu 3 -->
             <article class="flex flex-col rounded-2xl border border-gold-400/35 bg-wine-950/80 p-6 shadow-sacral transition hover:border-gold-400/70">
               <div class="flex items-center gap-4">
-                   <img
-  src="maciej2.jpeg"
-  alt="Maciej Tomczyk"
-  class="h-16 w-16 shrink-0 rounded-xl border border-gold-400/40 object-cover object-top"
-/>
+                <img src="maciej2.jpeg" alt="Maciej Tomczyk" class="h-16 w-16 shrink-0 rounded-xl border border-gold-400/40 object-cover object-top" />
                 <div>
                   <h4 class="font-serif text-2xl font-bold leading-tight text-parchment-50">Maciej Tomczyk</h4>
                   <p class="mt-0.5 text-xs font-semibold tracking-wide text-gold-300">Założyciel • Reżyseria i aktor</p>
@@ -819,161 +758,116 @@
         </div>
 
       </div>
-  </section>
+    </section>
 
-  <div class="gold-rule mx-auto max-w-6xl"></div>
+    <div class="gold-rule mx-auto max-w-6xl"></div>
 
- <!-- ========================================================= -->
-<!-- SEKCJA CASTING / DOŁĄCZ DO ZESPOŁU                        -->
-<!-- ========================================================= -->
-<section id="casting" class="relative mx-auto max-w-6xl px-4 py-16 sm:px-6 lg:px-8">
-  <div class="rounded-3xl border border-[#C89D54]/25 bg-[#3B0D14]/60 p-6 shadow-2xl sm:p-10 lg:p-12">
-    <div class="grid grid-cols-1 items-start gap-10 lg:grid-cols-12 lg:gap-12">
-      
-      <!-- LEWA KOLUMNA: Opis i 3 punkty -->
-      <div class="lg:col-span-5 lg:pt-2">
-        <p class="text-xs font-semibold uppercase tracking-[0.22em] text-[#C89D54]">
-          CASTING &bull; #CASTING
-        </p>
-        <h2 class="mt-3 font-serif text-4xl font-bold leading-tight text-[#F3ECE0] sm:text-5xl">
-          Dołącz do naszego teatru
-        </h2>
-        <p class="mt-5 text-sm leading-relaxed text-[#F3ECE0]/80 sm:text-base">
-          Budujemy zespół od podstaw i piszemy pierwsze scenariusze. Jeśli czujesz, że Bóg zaprasza Cię do dzielenia się wiarą przez słowo i scenę — napisz do nas.
-        </p>
+    <!-- ========================================================= -->
+    <!-- SEKCJA CASTING / DOŁĄCZ DO ZESPOŁU                        -->
+    <!-- ========================================================= -->
+    <section id="casting" class="relative mx-auto max-w-6xl px-4 py-16 sm:px-6 lg:px-8">
+      <div class="rounded-3xl border border-[#C89D54]/25 bg-[#3B0D14]/60 p-6 shadow-2xl sm:p-10 lg:p-12">
+        <div class="grid grid-cols-1 items-start gap-10 lg:grid-cols-12 lg:gap-12">
 
-        <div class="mt-8 space-y-5">
-          <div class="flex items-start gap-3.5">
-            <span class="flex h-6 w-6 shrink-0 items-center justify-center rounded-full border border-[#C89D54]/40 bg-[#C89D54]/10 text-xs font-semibold text-[#C89D54]">
-              1
-            </span>
-            <p class="text-sm leading-relaxed text-[#F3ECE0]/85">
-              <strong class="font-semibold text-[#F3ECE0]">Brak wymogu szkoły aktorskiej</strong> — doświadczenie jest mile widziane, ale nieobowiązkowe.
+          <div class="lg:col-span-5 lg:pt-2">
+            <p class="text-xs font-semibold uppercase tracking-[0.22em] text-[#C89D54]">
+              CASTING &bull; #CASTING
             </p>
+            <h2 class="mt-3 font-serif text-4xl font-bold leading-tight text-[#F3ECE0] sm:text-5xl">
+              Dołącz do naszego teatru
+            </h2>
+            <p class="mt-5 text-sm leading-relaxed text-[#F3ECE0]/80 sm:text-base">
+              Budujemy zespół od podstaw i piszemy pierwsze scenariusze. Jeśli czujesz, że Bóg zaprasza Cię do dzielenia się wiarą przez słowo i scenę — napisz do nas.
+            </p>
+
+            <div class="mt-8 space-y-5">
+              <div class="flex items-start gap-3.5">
+                <span class="flex h-6 w-6 shrink-0 items-center justify-center rounded-full border border-[#C89D54]/40 bg-[#C89D54]/10 text-xs font-semibold text-[#C89D54]">1</span>
+                <p class="text-sm leading-relaxed text-[#F3ECE0]/85">
+                  <strong class="font-semibold text-[#F3ECE0]">Brak wymogu szkoły aktorskiej</strong> — doświadczenie jest mile widziane, ale nieobowiązkowe.
+                </p>
+              </div>
+              <div class="flex items-start gap-3.5">
+                <span class="flex h-6 w-6 shrink-0 items-center justify-center rounded-full border border-[#C89D54]/40 bg-[#C89D54]/10 text-xs font-semibold text-[#C89D54]">2</span>
+                <p class="text-sm leading-relaxed text-[#F3ECE0]/85">
+                  <strong class="font-semibold text-[#F3ECE0]">Próby i pierwsze spotkania</strong> — terminy ustalamy wspólnie z zespołem, dopasowując się do pracy i studiów.
+                </p>
+              </div>
+              <div class="flex items-start gap-3.5">
+                <span class="flex h-6 w-6 shrink-0 items-center justify-center rounded-full border border-[#C89D54]/40 bg-[#C89D54]/10 text-xs font-semibold text-[#C89D54]">3</span>
+                <p class="text-sm leading-relaxed text-[#F3ECE0]/85">
+                  <strong class="font-semibold text-[#F3ECE0]">Atmosfera wspólnoty</strong> — modlitwa, zaufanie i radość z tworzenia dobra.
+                </p>
+              </div>
+            </div>
           </div>
 
-          <div class="flex items-start gap-3.5">
-            <span class="flex h-6 w-6 shrink-0 items-center justify-center rounded-full border border-[#C89D54]/40 bg-[#C89D54]/10 text-xs font-semibold text-[#C89D54]">
-              2
-            </span>
-            <p class="text-sm leading-relaxed text-[#F3ECE0]/85">
-              <strong class="font-semibold text-[#F3ECE0]">Próby i pierwsze spotkania</strong> — terminy ustalamy wspólnie z zespołem, dopasowując się do pracy i studiów.
-            </p>
+          <div class="lg:col-span-7">
+            <div class="rounded-2xl border border-[#C89D54]/25 bg-[#2A070C]/80 p-6 shadow-xl sm:p-8">
+              <h3 class="font-serif text-2xl font-bold text-[#F3ECE0]">
+                Formularz zgłoszeniowy
+              </h3>
+              <p class="mt-1 text-xs text-[#F3ECE0]/70 sm:text-sm">
+                Wypełnij krótkie zgłoszenie — odezwiemy się i umówimy na rozmowę.
+              </p>
+
+              <form action="https://api.web3forms.com/submit" method="POST" id="casting-form" class="mt-6 space-y-4">
+                <input type="hidden" name="access_key" value="dfea9bd2-c67c-4948-911a-728d4e616a8b">
+                <input type="hidden" name="subject" value="Nowe zgłoszenie na casting — Teatr Genezjusz">
+                <input type="hidden" name="from_name" value="Strona teatrgenezjusz.pl">
+                <input type="hidden" name="redirect" value="https://teatrgenezjusz.pl/">
+
+                <div>
+                  <label for="casting-imie" class="block text-xs font-medium uppercase tracking-wider text-[#F3ECE0]/80">
+                    Imię i nazwisko *
+                  </label>
+                  <input id="casting-imie" name="imie" type="text" required placeholder="np. Jan Kowalski" class="mt-1.5 w-full rounded-xl border border-[#C89D54]/25 bg-black/25 px-4 py-3 text-sm text-[#F3ECE0] placeholder-[#F3ECE0]/35 outline-none transition focus:border-[#C89D54]" />
+                </div>
+
+                <div>
+                  <label for="casting-kontakt" class="block text-xs font-medium uppercase tracking-wider text-[#F3ECE0]/80">
+                    E-mail lub telefon *
+                  </label>
+                  <input id="casting-kontakt" name="kontakt" type="text" required placeholder="np. jan@example.com lub 600 000 000" class="mt-1.5 w-full rounded-xl border border-[#C89D54]/25 bg-black/25 px-4 py-3 text-sm text-[#F3ECE0] placeholder-[#F3ECE0]/35 outline-none transition focus:border-[#C89D54]" />
+                </div>
+
+                <div>
+                  <label for="casting-miasto" class="block text-xs font-medium uppercase tracking-wider text-[#F3ECE0]/80">
+                    Miasto / okolica *
+                  </label>
+                  <input id="casting-miasto" name="miasto" type="text" required placeholder="np. Łódź i okolice" class="mt-1.5 w-full rounded-xl border border-[#C89D54]/25 bg-black/25 px-4 py-3 text-sm text-[#F3ECE0] placeholder-[#F3ECE0]/35 outline-none transition focus:border-[#C89D54]" />
+                </div>
+
+                <div>
+                  <label for="casting-opis" class="block text-xs font-medium uppercase tracking-wider text-[#F3ECE0]/80">
+                    Kilka słów o sobie
+                  </label>
+                  <textarea id="casting-opis" name="opis" rows="3" placeholder="Napisz krótko, dlaczego chcesz dołączyć (doświadczenie jest opcjonalne)." class="mt-1.5 w-full rounded-xl border border-[#C89D54]/25 bg-black/25 px-4 py-3 text-sm text-[#F3ECE0] placeholder-[#F3ECE0]/35 outline-none transition focus:border-[#C89D54]"></textarea>
+                </div>
+
+                <div class="pt-1">
+                  <label class="flex items-start gap-3 cursor-pointer">
+                    <input type="checkbox" name="zgoda_rodo" value="Tak" required class="mt-0.5 h-4 w-4 shrink-0 rounded border border-[#C89D54]/40 bg-black/25 accent-[#C89D54] cursor-pointer" />
+                    <span class="text-xs leading-relaxed text-[#F3ECE0]/75">
+                      Wyrażam zgodę na przetwarzanie moich danych osobowych przez Vox Dei — Teatr Genezjusz w celu kontaktu i rozpatrzenia zgłoszenia na casting (zgodnie z RODO). *
+                    </span>
+                  </label>
+                </div>
+
+                <div class="pt-2">
+                  <button type="submit" class="w-full rounded-full bg-[#C89D54] px-6 py-3.5 text-sm font-semibold text-[#2A080D] transition hover:bg-[#d6b06c] cursor-pointer">
+                    Wyślij zgłoszenie
+                  </button>
+                </div>
+              </form>
+            </div>
           </div>
 
-          <div class="flex items-start gap-3.5">
-            <span class="flex h-6 w-6 shrink-0 items-center justify-center rounded-full border border-[#C89D54]/40 bg-[#C89D54]/10 text-xs font-semibold text-[#C89D54]">
-              3
-            </span>
-            <p class="text-sm leading-relaxed text-[#F3ECE0]/85">
-              <strong class="font-semibold text-[#F3ECE0]">Atmosfera wspólnoty</strong> — modlitwa, zaufanie i radość z tworzenia dobra.
-            </p>
-          </div>
         </div>
       </div>
+    </section>
 
-      <!-- PRAWA KOLUMNA: Karta formularza -->
-      <div class="lg:col-span-7">
-        <div class="rounded-2xl border border-[#C89D54]/25 bg-[#2A070C]/80 p-6 shadow-xl sm:p-8">
-          <h3 class="font-serif text-2xl font-bold text-[#F3ECE0]">
-            Formularz zgłoszeniowy
-          </h3>
-          <p class="mt-1 text-xs text-[#F3ECE0]/70 sm:text-sm">
-            Wypełnij krótkie zgłoszenie — odezwiemy się i umówimy na rozmowę.
-          </p>
-
-          <form action="https://api.web3forms.com/submit" method="POST" id="casting-form" class="mt-6 space-y-4">
-            <input type="hidden" name="access_key" value="dfea9bd2-c67c-4948-911a-728d4e616a8b">
-            <input type="hidden" name="subject" value="Nowe zgłoszenie na casting — Teatr Genezjusz">
-            <input type="hidden" name="from_name" value="Strona teatrgenezjusz.pl">
-            <input type="hidden" name="redirect" value="https://teatrgenezjusz.pl/">
-
-            <div>
-              <label for="casting-imie" class="block text-xs font-medium uppercase tracking-wider text-[#F3ECE0]/80">
-                Imię i nazwisko *
-              </label>
-              <input
-                id="casting-imie"
-                name="imie"
-                type="text"
-                required
-                placeholder="np. Jan Kowalski"
-                class="mt-1.5 w-full rounded-xl border border-[#C89D54]/25 bg-black/25 px-4 py-3 text-sm text-[#F3ECE0] placeholder-[#F3ECE0]/35 outline-none transition focus:border-[#C89D54]"
-              />
-            </div>
-
-            <div>
-              <label for="casting-kontakt" class="block text-xs font-medium uppercase tracking-wider text-[#F3ECE0]/80">
-                E-mail lub telefon *
-              </label>
-              <input
-                id="casting-kontakt"
-                name="kontakt"
-                type="text"
-                required
-                placeholder="np. jan@example.com lub 600 000 000"
-                class="mt-1.5 w-full rounded-xl border border-[#C89D54]/25 bg-black/25 px-4 py-3 text-sm text-[#F3ECE0] placeholder-[#F3ECE0]/35 outline-none transition focus:border-[#C89D54]"
-              />
-            </div>
-
-            <div>
-              <label for="casting-miasto" class="block text-xs font-medium uppercase tracking-wider text-[#F3ECE0]/80">
-                Miasto / okolica *
-              </label>
-              <input
-                id="casting-miasto"
-                name="miasto"
-                type="text"
-                required
-                placeholder="np. Łódź i okolice"
-                class="mt-1.5 w-full rounded-xl border border-[#C89D54]/25 bg-black/25 px-4 py-3 text-sm text-[#F3ECE0] placeholder-[#F3ECE0]/35 outline-none transition focus:border-[#C89D54]"
-              />
-            </div>
-
-            <div>
-              <label for="casting-opis" class="block text-xs font-medium uppercase tracking-wider text-[#F3ECE0]/80">
-                Kilka słów o sobie
-              </label>
-              <textarea
-                id="casting-opis"
-                name="opis"
-                rows="3"
-                placeholder="Napisz krótko, dlaczego chcesz dołączyć (doświadczenie jest opcjonalne)."
-                class="mt-1.5 w-full rounded-xl border border-[#C89D54]/25 bg-black/25 px-4 py-3 text-sm text-[#F3ECE0] placeholder-[#F3ECE0]/35 outline-none transition focus:border-[#C89D54]"
-              ></textarea>
-            </div>
-            
-<div class="pt-1">
-              <label class="flex items-start gap-3 cursor-pointer">
-                <input
-                  type="checkbox"
-                  name="zgoda_rodo"
-                  value="Tak"
-                  required
-                  class="mt-0.5 h-4 w-4 shrink-0 rounded border border-[#C89D54]/40 bg-black/25 accent-[#C89D54] cursor-pointer"
-                />
-                <span class="text-xs leading-relaxed text-[#F3ECE0]/75">
-                  Wyrażam zgodę na przetwarzanie moich danych osobowych przez Vox Dei — Teatr Genezjusz w celu kontaktu i rozpatrzenia zgłoszenia na casting (zgodnie z RODO). *
-                </span>
-              </label>
-            </div>
-            <div class="pt-2">
-              <button
-                type="submit"
-                class="w-full rounded-full bg-[#C89D54] px-6 py-3.5 text-sm font-semibold text-[#2A080D] transition hover:bg-[#d6b06c] cursor-pointer"
-              >
-                Wyślij zgłoszenie
-              </button>
-            </div>
-          </form>
-        </div>
-      </div>
-
-    </div>
-  </div>
-</section>
-
-  <div class="gold-rule mx-auto max-w-6xl"></div>
+    <div class="gold-rule mx-auto max-w-6xl"></div>
 
     <!-- =================================================================== -->
     <!-- 5. GDZIE GRAMY (TRASA I ZREALIZOWANE WYSTĘPY)                       -->
@@ -992,7 +886,6 @@
         </div>
 
         <div class="mt-10 grid gap-8 lg:grid-cols-12">
-          <!-- Nadchodzące występy (7 kolumn) -->
           <div class="lg:col-span-7">
             <div class="overflow-hidden rounded-3xl border border-gold-400/40 bg-wine-950/80 shadow-sacral">
               <div class="flex items-center justify-between border-b border-gold-400/25 bg-wine-900/85 px-6 py-4">
@@ -1005,98 +898,57 @@
               <ul class="divide-y divide-gold-400/15">
                 <li class="flex flex-col justify-between gap-3 px-6 py-5 sm:flex-row sm:items-center">
                   <div>
-                    <div class="text-xs font-bold tracking-wider text-gold-300 uppercase">
-                      Niedziela, 15 marca • godz. 19:00 (po Mszy św. wieczornej)
-                    </div>
-                    <div class="mt-1 font-serif text-2xl font-bold text-parchment-50">
-                      Parafia pw. Św. Maksymiliana Kolbego — Łódź
-                    </div>
-                    <div class="mt-0.5 text-xs text-parchment-200/80 sm:text-sm">
-                      Spektakl: <strong class="text-parchment-50">„Światło Krzyża — Misterium o Nadziei”</strong>
-                    </div>
+                    <div class="text-xs font-bold tracking-wider text-gold-300 uppercase">Niedziela, 15 marca • godz. 19:00 (po Mszy św. wieczornej)</div>
+                    <div class="mt-1 font-serif text-2xl font-bold text-parchment-50">Parafia pw. Św. Maksymiliana Kolbego — Łódź</div>
+                    <div class="mt-0.5 text-xs text-parchment-200/80 sm:text-sm">Spektakl: <strong class="text-parchment-50">„Światło Krzyża — Misterium o Nadziei”</strong></div>
                   </div>
-                  <span class="self-start rounded-xl border border-gold-400/40 bg-wine-800/80 px-3 py-1.5 text-xs font-semibold text-gold-300 sm:self-center">
-                    Wstęp wolny / ofiara
-                  </span>
+                  <span class="self-start rounded-xl border border-gold-400/40 bg-wine-800/80 px-3 py-1.5 text-xs font-semibold text-gold-300 sm:self-center">Wstęp wolny / ofiara</span>
                 </li>
 
                 <li class="flex flex-col justify-between gap-3 px-6 py-5 sm:flex-row sm:items-center">
                   <div>
-                    <div class="text-xs font-bold tracking-wider text-gold-300 uppercase">
-                      Piątek, 20 marca • godz. 19:30 (po Drodze Krzyżowej)
-                    </div>
-                    <div class="mt-1 font-serif text-2xl font-bold text-parchment-50">
-                      Parafia pw. Wniebowzięcia NMP — Zgierz
-                    </div>
-                    <div class="mt-0.5 text-xs text-parchment-200/80 sm:text-sm">
-                      Spektakl: <strong class="text-parchment-50">„Głos z Pustyni — Powrót do Źródła”</strong>
-                    </div>
+                    <div class="text-xs font-bold tracking-wider text-gold-300 uppercase">Piątek, 20 marca • godz. 19:30 (po Drodze Krzyżowej)</div>
+                    <div class="mt-1 font-serif text-2xl font-bold text-parchment-50">Parafia pw. Wniebowzięcia NMP — Zgierz</div>
+                    <div class="mt-0.5 text-xs text-parchment-200/80 sm:text-sm">Spektakl: <strong class="text-parchment-50">„Głos z Pustyni — Powrót do Źródła”</strong></div>
                   </div>
-                  <span class="self-start rounded-xl border border-gold-400/40 bg-wine-800/80 px-3 py-1.5 text-xs font-semibold text-gold-300 sm:self-center">
-                    Wstęp wolny / ofiara
-                  </span>
+                  <span class="self-start rounded-xl border border-gold-400/40 bg-wine-800/80 px-3 py-1.5 text-xs font-semibold text-gold-300 sm:self-center">Wstęp wolny / ofiara</span>
                 </li>
 
                 <li class="flex flex-col justify-between gap-3 px-6 py-5 sm:flex-row sm:items-center">
                   <div>
-                    <div class="text-xs font-bold tracking-wider text-gold-300 uppercase">
-                      Niedziela, 29 marca • godz. 17:00
-                    </div>
-                    <div class="mt-1 font-serif text-2xl font-bold text-parchment-50">
-                      Parafia pw. Św. Stanisława Kostki — Aleksandrów Łódzki
-                    </div>
-                    <div class="mt-0.5 text-xs text-parchment-200/80 sm:text-sm">
-                      Spektakl: <strong class="text-parchment-50">„Dom Ojca — Przypowieść o Przebaczeniu”</strong>
-                    </div>
+                    <div class="text-xs font-bold tracking-wider text-gold-300 uppercase">Niedziela, 29 marca • godz. 17:00</div>
+                    <div class="mt-1 font-serif text-2xl font-bold text-parchment-50">Parafia pw. Św. Stanisława Kostki — Aleksandrów Łódzki</div>
+                    <div class="mt-0.5 text-xs text-parchment-200/80 sm:text-sm">Spektakl: <strong class="text-parchment-50">„Dom Ojca — Przypowieść o Przebaczeniu”</strong></div>
                   </div>
-                  <span class="self-start rounded-xl border border-gold-400/40 bg-wine-800/80 px-3 py-1.5 text-xs font-semibold text-gold-300 sm:self-center">
-                    Wstęp wolny / ofiara
-                  </span>
+                  <span class="self-start rounded-xl border border-gold-400/40 bg-wine-800/80 px-3 py-1.5 text-xs font-semibold text-gold-300 sm:self-center">Wstęp wolny / ofiara</span>
                 </li>
               </ul>
             </div>
           </div>
 
-          <!-- Zrealizowane występy — rekomendacja dla proboszczów (5 kolumn) -->
           <div class="lg:col-span-5">
             <div class="flex h-full flex-col justify-between rounded-3xl border border-gold-400/35 bg-wine-950/75 p-6 shadow-sacral sm:p-7">
               <div>
                 <div class="text-xs font-bold tracking-wider text-gold-400 uppercase">Zrealizowane występy</div>
-                <h3 class="mt-1.5 font-serif text-2xl font-bold text-parchment-50">
-                  Parafie i wspólnoty, w których już graliśmy
-                </h3>
-                <p class="mt-2 text-xs leading-relaxed text-parchment-200/75">
-                  Każde spotkanie w świątyni to dla nas cenne doświadczenie duszpasterskie i organizacyjne.
-                </p>
+                <h3 class="mt-1.5 font-serif text-2xl font-bold text-parchment-50">Parafie i wspólnoty, w których już graliśmy</h3>
+                <p class="mt-2 text-xs leading-relaxed text-parchment-200/75">Każde spotkanie w świątyni to dla nas cenne doświadczenie duszpasterskie i organizacyjne.</p>
 
                 <ul class="mt-5 space-y-3 text-sm">
                   <li class="flex items-start gap-2.5 rounded-xl border border-gold-400/20 bg-wine-900/50 px-3.5 py-2.5">
                     <span class="mt-0.5 text-gold-400">✦</span>
-                    <div>
-                      <strong class="text-parchment-50">Parafia pw. Św. Józefa Oblubieńca NMP — Pabianice</strong>
-                      <div class="text-xs text-parchment-200/75">Misterium pasyjne podczas rekolekcji wielkopostnych</div>
-                    </div>
+                    <div><strong class="text-parchment-50">Parafia pw. Św. Józefa Oblubieńca NMP — Pabianice</strong><div class="text-xs text-parchment-200/75">Misterium pasyjne podczas rekolekcji wielkopostnych</div></div>
                   </li>
                   <li class="flex items-start gap-2.5 rounded-xl border border-gold-400/20 bg-wine-900/50 px-3.5 py-2.5">
                     <span class="mt-0.5 text-gold-400">✦</span>
-                    <div>
-                      <strong class="text-parchment-50">Parafia pw. Najświętszego Serca Jezusowego — Sieradz</strong>
-                      <div class="text-xs text-parchment-200/75">Wieczór ewangelizacyjny dla młodzieży i dorosłych</div>
-                    </div>
+                    <div><strong class="text-parchment-50">Parafia pw. Najświętszego Serca Jezusowego — Sieradz</strong><div class="text-xs text-parchment-200/75">Wieczór ewangelizacyjny dla młodzieży i dorosłych</div></div>
                   </li>
                   <li class="flex items-start gap-2.5 rounded-xl border border-gold-400/20 bg-wine-900/50 px-3.5 py-2.5">
                     <span class="mt-0.5 text-gold-400">✦</span>
-                    <div>
-                      <strong class="text-parchment-50">Parafia pw. Dobrego Pasterza — Piotrków Trybunalski</strong>
-                      <div class="text-xs text-parchment-200/75">Jasełka ewangelizacyjne dla rodzin</div>
-                    </div>
+                    <div><strong class="text-parchment-50">Parafia pw. Dobrego Pasterza — Piotrków Trybunalski</strong><div class="text-xs text-parchment-200/75">Jasełka ewangelizacyjne dla rodzin</div></div>
                   </li>
                   <li class="flex items-start gap-2.5 rounded-xl border border-gold-400/20 bg-wine-900/50 px-3.5 py-2.5">
                     <span class="mt-0.5 text-gold-400">✦</span>
-                    <div>
-                      <strong class="text-parchment-50">Parafia pw. Św. Katarzyny — Koluszki</strong>
-                      <div class="text-xs text-parchment-200/75">Spektakl na zakończenie rekolekcji adwentowych</div>
-                    </div>
+                    <div><strong class="text-parchment-50">Parafia pw. Św. Katarzyny — Koluszki</strong><div class="text-xs text-parchment-200/75">Spektakl na zakończenie rekolekcji adwentowych</div></div>
                   </li>
                 </ul>
               </div>
@@ -1120,7 +972,6 @@
     <section id="dla-parafii" class="parchment-surface border-y border-gold-400/45 py-16 sm:py-24">
       <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
 
-        <!-- Nagłówek widoczny wyłącznie na wydruku / PDF -->
         <div class="print-only-header mb-6 hidden border-b-2 border-wine-900 pb-4">
           <div class="font-display text-2xl font-bold tracking-widest">VOX DEI — TEATR GENEZJUSZ</div>
           <div class="font-serif text-lg italic">Karta informacyjna i wymagania techniczne dla parafii i organizatorów</div>
@@ -1150,75 +1001,47 @@
         </div>
 
         <div class="mt-10 grid gap-8 lg:grid-cols-12">
-          <!-- Wymagania techniczne w 5 konkretnych punktach (7 kolumn) -->
           <div class="lg:col-span-7">
             <div class="rounded-2xl border border-gold-500/40 bg-parchment-50 p-6 shadow-md sm:p-8">
-              <h3 class="font-serif text-2xl font-bold text-wine-900 sm:text-3xl">
-                Wymagania techniczne w 5 prostych punktach
-              </h3>
+              <h3 class="font-serif text-2xl font-bold text-wine-900 sm:text-3xl">Wymagania techniczne w 5 prostych punktach</h3>
               <ol class="mt-6 space-y-4 text-sm leading-relaxed text-wine-900/90">
-  <li class="flex items-start gap-3.5">
-    <span class="flex h-7 w-7 shrink-0 items-center justify-center rounded-lg bg-wine-900 font-display text-xs font-bold text-gold-300">1</span>
-    <div>
-      <strong class="text-wine-950">Przestrzeń gry przed prezbiterium lub w nawie:</strong> potrzebujemy ok. <strong>4 × 3 m</strong> równej powierzchni (bez przesuwania stałych elementów wyposażenia kościoła). Gramy również w kaplicach i większych salkach parafialnych.
-    </div>
-  </li>
-
-  <li class="flex items-start gap-3.5">
-    <span class="flex h-7 w-7 shrink-0 items-center justify-center rounded-lg bg-wine-900 font-display text-xs font-bold text-gold-300">2</span>
-    <div>
-      <strong class="text-wine-950">Zasilanie elektryczne:</strong> jeśli będzie potrzebne, kwestię dostępu do zasilania (np. 1–2 gniazd 230V) ustalamy indywidualnie z parafią przed przyjazdem.
-    </div>
-  </li>
-
-  <li class="flex items-start gap-3.5">
-    <span class="flex h-7 w-7 shrink-0 items-center justify-center rounded-lg bg-wine-900 font-display text-xs font-bold text-gold-300">3</span>
-    <div>
-      <strong class="text-wine-950">Nagłośnienie i oświetlenie:</strong> nie posiadamy jeszcze własnego zaplecza technicznego — oprawę dźwiękową i świetlną (lub jej brak) zawsze uzgadniamy z parafią, korzystając z możliwości świątyni i prostych rozwiązań dopasowanych do modlitwy.
-    </div>
-  </li>
-
-  <li class="flex items-start gap-3.5">
-    <span class="flex h-7 w-7 shrink-0 items-center justify-center rounded-lg bg-wine-900 font-display text-xs font-bold text-gold-300">4</span>
-    <div>
-      <strong class="text-wine-950">Zaplecze / garderoba dla zespołu:</strong> zakrystia, salka katechetyczna lub inne zamykane pomieszczenie dla 4–5 osób na przebranie się i skupienie przed spektaklem.
-    </div>
-  </li>
-
-  <li class="flex items-start gap-3.5">
-    <span class="flex h-7 w-7 shrink-0 items-center justify-center rounded-lg bg-wine-900 font-display text-xs font-bold text-gold-300">5</span>
-    <div>
-      <strong class="text-wine-950">Dojazd i postój:</strong> zwykłe miejsce postojowe dla zespołu na terenie parafii lub w pobliżu świątyni — bez specjalnych wymogów pod rozładunek.
-    </div>
-  </li>
-</ol>
+                <li class="flex items-start gap-3.5">
+                  <span class="flex h-7 w-7 shrink-0 items-center justify-center rounded-lg bg-wine-900 font-display text-xs font-bold text-gold-300">1</span>
+                  <div><strong class="text-wine-950">Przestrzeń gry przed prezbiterium lub w nawie:</strong> potrzebujemy ok. <strong>4 × 3 m</strong> równej powierzchni (bez przesuwania stałych elementów wyposażenia kościoła). Gramy również w kaplicach i większych salkach parafialnych.</div>
+                </li>
+                <li class="flex items-start gap-3.5">
+                  <span class="flex h-7 w-7 shrink-0 items-center justify-center rounded-lg bg-wine-900 font-display text-xs font-bold text-gold-300">2</span>
+                  <div><strong class="text-wine-950">Zasilanie elektryczne:</strong> jeśli będzie potrzebne, kwestię dostępu do zasilania (np. 1–2 gniazd 230V) ustalamy indywidualnie z parafią przed przyjazdem.</div>
+                </li>
+                <li class="flex items-start gap-3.5">
+                  <span class="flex h-7 w-7 shrink-0 items-center justify-center rounded-lg bg-wine-900 font-display text-xs font-bold text-gold-300">3</span>
+                  <div><strong class="text-wine-950">Nagłośnienie i oświetlenie:</strong> nie posiadamy jeszcze własnego zaplecza technicznego — oprawę dźwiękową i świetlną (lub jej brak) zawsze uzgadniamy z parafią, korzystając z możliwości świątyni i prostych rozwiązań dopasowanych do modlitwy.</div>
+                </li>
+                <li class="flex items-start gap-3.5">
+                  <span class="flex h-7 w-7 shrink-0 items-center justify-center rounded-lg bg-wine-900 font-display text-xs font-bold text-gold-300">4</span>
+                  <div><strong class="text-wine-950">Zaplecze / garderoba dla zespołu:</strong> zakrystia, salka katechetyczna lub inne zamykane pomieszczenie dla 4–5 osób na przebranie się i skupienie przed spektaklem.</div>
+                </li>
+                <li class="flex items-start gap-3.5">
+                  <span class="flex h-7 w-7 shrink-0 items-center justify-center rounded-lg bg-wine-900 font-display text-xs font-bold text-gold-300">5</span>
+                  <div><strong class="text-wine-950">Dojazd i postój:</strong> zwykłe miejsce postojowe dla zespołu na terenie parafii lub w pobliżu świątyni — bez specjalnych wymogów pod rozładunek.</div>
+                </li>
+              </ol>
             </div>
           </div>
 
-          <!-- Przebieg wizyty i zasady finansowania (5 kolumn) -->
           <div class="space-y-6 lg:col-span-5">
             <div class="rounded-2xl border border-gold-500/40 bg-parchment-50 p-6 shadow-md">
-              <h3 class="font-serif text-2xl font-bold text-wine-900">
-                Przebieg wizyty w parafii
-              </h3>
+              <h3 class="font-serif text-2xl font-bold text-wine-900">Przebieg wizyty w parafii</h3>
               <ul class="mt-4 space-y-3 text-sm leading-relaxed text-wine-900/90">
-                <li class="border-l-2 border-gold-500 pl-3.5">
-                  <strong>ok. 90 min przed spektaklem:</strong> przyjazd zespołu, rozładunek i dyskretne ustawienie sprzętu (z pełnym poszanowaniem trwających Mszy św. i nabożeństw).
-                </li>
-                <li class="border-l-2 border-gold-500 pl-3.5">
-                  <strong>45–55 min:</strong> prezentacja spektaklu (z możliwością krótkiego słowa wprowadzenia przez księdza lub wspólnej modlitwy na zakończenie).
-                </li>
-                <li class="border-l-2 border-gold-500 pl-3.5">
-                  <strong>ok. 30 min po spektaklu:</strong> sprawne złożenie sprzętu i przywrócenie pełnego porządku w kościele.
-                </li>
+                <li class="border-l-2 border-gold-500 pl-3.5"><strong>ok. 90 min przed spektaklem:</strong> przyjazd zespołu, rozładunek i dyskretne ustawienie sprzętu (z pełnym poszanowaniem trwających Mszy św. i nabożeństw).</li>
+                <li class="border-l-2 border-gold-500 pl-3.5"><strong>45–55 min:</strong> prezentacja spektaklu (z możliwością krótkiego słowa wprowadzenia przez księdza lub wspólnej modlitwy na zakończenie).</li>
+                <li class="border-l-2 border-gold-500 pl-3.5"><strong>ok. 30 min po spektaklu:</strong> sprawne złożenie sprzętu i przywrócenie pełnego porządku w kościele.</li>
               </ul>
             </div>
 
             <div class="rounded-2xl border border-wine-900/25 bg-wine-900 p-6 text-parchment-50 shadow-md">
               <div class="text-xs font-bold tracking-wider text-gold-300 uppercase">Zasady współpracy</div>
-              <h3 class="mt-1 font-serif text-2xl font-bold text-parchment-50">
-                Elastyczne zasady finansowania
-              </h3>
+              <h3 class="mt-1 font-serif text-2xl font-bold text-parchment-50">Elastyczne zasady finansowania</h3>
               <p class="mt-2.5 text-sm leading-relaxed text-parchment-100/90">
                 Działamy ewangelizacyjnie — nie chcemy, aby finanse były przeszkodą dla małych lub uboższych parafii. Współpracujemy na zasadzie <strong>dobrowolnej ofiary składanej przez wiernych po spektaklu</strong> lub indywidualnie ustalonego <strong>zwrotu kosztów dojazdu i utrzymania zespołu</strong>.
               </p>
@@ -1230,7 +1053,7 @@
     </section>
 
     <!-- =================================================================== -->
-    <!-- 7. WSPARCIE I OFIARA (NUMER KONTA Z KOPIOWANIEM JEDNYM KLIKNIĘCIEM) -->
+    <!-- 7. WSPARCIE I OFIARA                                                -->
     <!-- =================================================================== -->
     <section id="wsparcie" class="py-16 sm:py-24">
       <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
@@ -1238,7 +1061,6 @@
         <div class="rounded-3xl border border-gold-400/45 bg-gradient-to-br from-wine-950/95 via-wine-900/90 to-wine-950/95 p-6 shadow-sacral sm:p-10 lg:p-12">
           <div class="grid gap-10 lg:grid-cols-12 lg:items-center">
 
-            <!-- Lewa strona: sens wsparcia i przeznaczenie ofiar -->
             <div class="lg:col-span-6">
               <span class="inline-block rounded-full border border-gold-400/35 bg-gold-400/10 px-3 py-1 text-xs font-bold tracking-wider text-gold-300 uppercase">
                 Wsparcie i ofiara
@@ -1253,49 +1075,27 @@
               <div class="mt-6">
                 <div class="text-xs font-bold tracking-wider text-gold-400 uppercase">Na co przeznaczamy przekazane ofiary:</div>
                 <ul class="mt-3 grid gap-2.5 text-sm text-parchment-100/90 sm:grid-cols-2">
-                  <li class="flex items-center gap-2 rounded-xl border border-gold-400/20 bg-wine-950/65 px-3.5 py-2.5">
-                    <span class="text-gold-400">✦</span>
-                    <span>Transport i paliwo na wyjazdy</span>
-                  </li>
-                  <li class="flex items-center gap-2 rounded-xl border border-gold-400/20 bg-wine-950/65 px-3.5 py-2.5">
-                    <span class="text-gold-400">✦</span>
-                   <span>Wsparcie na własny sprzęt</span>
-                  </li>
-                  <li class="flex items-center gap-2 rounded-xl border border-gold-400/20 bg-wine-950/65 px-3.5 py-2.5">
-                    <span class="text-gold-400">✦</span>
-                    <span>Kostiumy i rekwizyty sceniczne</span>
-                  </li>
-                  <li class="flex items-center gap-2 rounded-xl border border-gold-400/20 bg-wine-950/65 px-3.5 py-2.5">
-                    <span class="text-gold-400">✦</span>
-                    <span>Druk plakatów i materiałów dla parafii</span>
-                  </li>
+                  <li class="flex items-center gap-2 rounded-xl border border-gold-400/20 bg-wine-950/65 px-3.5 py-2.5"><span class="text-gold-400">✦</span><span>Transport i paliwo na wyjazdy</span></li>
+                  <li class="flex items-center gap-2 rounded-xl border border-gold-400/20 bg-wine-950/65 px-3.5 py-2.5"><span class="text-gold-400">✦</span><span>Wsparcie na własny sprzęt</span></li>
+                  <li class="flex items-center gap-2 rounded-xl border border-gold-400/20 bg-wine-950/65 px-3.5 py-2.5"><span class="text-gold-400">✦</span><span>Kostiumy i rekwizyty sceniczne</span></li>
+                  <li class="flex items-center gap-2 rounded-xl border border-gold-400/20 bg-wine-950/65 px-3.5 py-2.5"><span class="text-gold-400">✦</span><span>Druk plakatów i materiałów dla parafii</span></li>
                 </ul>
               </div>
             </div>
 
-            <!-- Prawa strona: informacja o wsparciu bez numeru konta -->
             <div class="lg:col-span-6">
               <div class="rounded-2xl border-2 border-gold-400/50 bg-wine-950/90 p-6 shadow-gold-ring sm:p-8">
                 <div class="border-b border-gold-400/20 pb-3.5">
-                  <span class="font-display text-sm font-bold tracking-wider text-gold-300 uppercase">
-                    Jak można nas wesprzeć
-                  </span>
+                  <span class="font-display text-sm font-bold tracking-wider text-gold-300 uppercase">Jak można nas wesprzeć</span>
                 </div>
 
                 <div class="mt-5 space-y-4 text-sm leading-relaxed text-parchment-100/90">
-                  <p>
-                    Liczymy na modlitwę w intencji naszego zespołu oraz polecanie spektakli w parafiach, wspólnotach i duszpasterstwach.
-                  </p>
-                  <p class="text-parchment-100/80">
-                    Kwestie ewentualnego wsparcia wyjazdów i ofiar ustalamy bezpośrednio podczas kontaktu z parafią lub organizatorami — nie publikujemy na stronie numeru konta do przelewów.
-                  </p>
+                  <p>Liczymy na modlitwę w intencji naszego zespołu oraz polecanie spektakli w parafiach, wspólnotach i duszpasterstwach.</p>
+                  <p class="text-parchment-100/80">Kwestie ewentualnego wsparcia wyjazdów i ofiar ustalamy bezpośrednio podczas kontaktu z parafią lub organizatorami — nie publikujemy na stronie numeru konta do przelewów.</p>
                 </div>
 
                 <div class="mt-6 border-t border-gold-400/20 pt-5">
-                  <a
-                    href="#kontakt"
-                    class="inline-flex items-center justify-center gap-2 rounded-xl border border-gold-300/80 bg-gold-400 px-5 py-3 text-sm font-bold text-wine-950 transition hover:bg-gold-300"
-                  >
+                  <a href="#kontakt" class="inline-flex items-center justify-center gap-2 rounded-xl border border-gold-300/80 bg-gold-400 px-5 py-3 text-sm font-bold text-wine-950 transition hover:bg-gold-300">
                     <span>Skontaktuj się z nami</span>
                     <span>→</span>
                   </a>
@@ -1310,18 +1110,15 @@
     </section>
 
     <!-- =================================================================== -->
-    <!-- 8. KONTAKT I ZAPROSZENIA (GOTOWY FORMULARZ POD WEB3FORMS)           -->
+    <!-- 8. KONTAKT I ZAPROSZENIA                                            -->
     <!-- =================================================================== -->
     <section id="kontakt" class="parchment-surface border-t border-gold-400/45 py-16 sm:py-24">
       <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <div class="grid gap-10 lg:grid-cols-12 lg:gap-12">
 
-          <!-- Lewa kolumna: dane kontaktowe -->
           <div class="lg:col-span-5">
             <p class="text-xs font-bold tracking-[0.22em] text-gold-600 uppercase">Kontakt i zaproszenia</p>
-            <h2 class="mt-2 font-serif text-3xl font-bold text-wine-900 sm:text-4xl">
-              Zaproś VOX DEI do swojej parafii
-            </h2>
+            <h2 class="mt-2 font-serif text-3xl font-bold text-wine-900 sm:text-4xl">Zaproś VOX DEI do swojej parafii</h2>
             <p class="mt-4 text-sm leading-relaxed text-wine-800/85 sm:text-base">
               Chętnie odpowiemy na pytania, doradzimy wybór spektaklu odpowiedniego do okresu liturgicznego i ustalimy dogodny termin wizyty w Waszej parafii.
             </p>
@@ -1337,38 +1134,24 @@
 
               <div class="border-t border-wine-900/10 pt-4">
                 <div class="text-xs font-bold tracking-wider text-wine-800/70 uppercase">Poczta elektroniczna</div>
-                <a href="mailto:kontakt@voxdei-genezjusz.pl" class="mt-1 inline-flex items-center gap-2 text-base font-bold text-wine-900 underline decoration-gold-600/55 underline-offset-4 transition hover:text-gold-600">
+                <a href="mailto:teatrgenezjusz@gmail.com" class="mt-1 inline-flex items-center gap-2 text-base font-bold text-wine-900 underline decoration-gold-600/55 underline-offset-4 transition hover:text-gold-600">
                   <span>teatrgenezjusz@gmail.com</span>
                 </a>
               </div>
-<div class="border-t border-wine-900/10 pt-4">
-          <div class="text-xs font-bold tracking-wider text-wine-800/70 uppercase">Instagram</div>
-          <a
-            href="https://www.instagram.com/teatrgenezjusz/"
-            target="_blank"
-            rel="noopener noreferrer"
-            class="mt-1 inline-flex items-center gap-2 text-base font-bold text-wine-900 underline decoration-gold-600/55 underline-offset-4 transition hover:text-gold-600"
-          >
-            <svg
-              class="h-4 w-4 shrink-0"
-              viewBox="0 0 24 24"
-              aria-hidden="true"
-              fill="none"
-              stroke="currentColor"
-              stroke-width="1.8"
-              stroke-linecap="round"
-              stroke-linejoin="round"
-            >
-              <rect x="3" y="3" width="18" height="18" rx="5" ry="5"></rect>
-              <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
-              <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
-            </svg>
-            <span>@teatrgenezjusz</span>
-          </a>
-          <p class="mt-0.5 text-xs text-wine-800/70">
-            Posty, kulisy i relacje z przedstawień pojawiają się tam na bieżąco.
-          </p>
-        </div>
+
+              <div class="border-t border-wine-900/10 pt-4">
+                <div class="text-xs font-bold tracking-wider text-wine-800/70 uppercase">Instagram</div>
+                <a href="https://www.instagram.com/teatrgenezjusz/" target="_blank" rel="noopener noreferrer" class="mt-1 inline-flex items-center gap-2 text-base font-bold text-wine-900 underline decoration-gold-600/55 underline-offset-4 transition hover:text-gold-600">
+                  <svg class="h-4 w-4 shrink-0" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                    <rect x="3" y="3" width="18" height="18" rx="5" ry="5"></rect>
+                    <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+                    <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+                  </svg>
+                  <span>@teatrgenezjusz</span>
+                </a>
+                <p class="mt-0.5 text-xs text-wine-800/70">Posty, kulisy i relacje z przedstawień pojawiają się tam na bieżąco.</p>
+              </div>
+
               <div class="border-t border-wine-900/10 pt-4 text-xs leading-relaxed text-wine-800/80">
                 <strong>VOX DEI — TEATR GENEZJUSZ</strong><br/>
                 Teatr objazdowy dla parafii, kościołów i wspólnot w całej Polsce.
@@ -1376,93 +1159,41 @@
             </div>
           </div>
 
-          <!-- Prawa kolumna: formularz statyczny skonfigurowany pod Web3Forms -->
           <div class="lg:col-span-7">
             <div class="rounded-2xl border border-gold-500/40 bg-parchment-50 p-6 shadow-lg sm:p-8">
-              <h3 class="font-serif text-2xl font-bold text-wine-900 sm:text-3xl">
-                Formularz zaproszenia spektaklu
-              </h3>
-              <p class="mt-1 text-xs text-wine-800/75">
-                Pola oznaczone gwiazdką (*) są wymagane. Wiadomość trafi bezpośrednio na skrzynkę e-mail teatru.
-              </p>
+              <h3 class="font-serif text-2xl font-bold text-wine-900 sm:text-3xl">Formularz zaproszenia spektaklu</h3>
+              <p class="mt-1 text-xs text-wine-800/75">Pola oznaczone gwiazdką (*) są wymagane. Wiadomość trafi bezpośrednio na skrzynkę e-mail teatru.</p>
 
-              <!-- =========================================================== -->
-              <!-- KONFIGURACJA WEB3FORMS (BEZ WŁASNEGO SERWERA):              -->
-              <!-- 1. Wejdź na https://web3forms.com i wpisz e-mail teatru.    -->
-              <!-- 2. Skopiuj otrzymany klucz (Access Key).                    -->
-              <!-- 3. Wklej go poniżej w atrybucie value="..." pola access_key.-->
-              <!-- =========================================================== -->
-              <form
-                id="contactForm"
-                action="https://api.web3forms.com/submit"
-                method="POST"
-                class="mt-6 space-y-5"
-              >
-                <!-- Wklej swój klucz z web3forms.com w miejsce TWÓJ_KLUCZ_WEB3FORMS -->
+              <form id="contactForm" action="https://api.web3forms.com/submit" method="POST" class="mt-6 space-y-5">
                 <input type="hidden" name="access_key" value="13542266-56ce-423f-b460-2c92f3359c88" />
                 <input type="hidden" name="subject" value="Nowe zaproszenie spektaklu — VOX DEI Teatr Genezjusz" />
                 <input type="hidden" name="from_name" value="Strona VOX DEI — Teatr Genezjusz" />
                 <input type="hidden" name="redirect" value="https://teatrgenezjusz.pl/">
-                <!-- Zabezpieczenie antyspamowe (honeypot) -->
                 <input type="checkbox" name="botcheck" class="hidden" style="display:none;" tabindex="-1" autocomplete="off" />
 
                 <div class="grid gap-5 sm:grid-cols-2">
                   <div>
-                    <label for="parish" class="block text-xs font-bold tracking-wide text-wine-900 uppercase">
-                      Nazwa parafii / kościoła *
-                    </label>
-                    <input
-                      id="parish"
-                      name="parafia"
-                      type="text"
-                      required
-                      placeholder="np. Parafia pw. Św. Józefa"
-                      class="mt-1.5 w-full rounded-xl border border-wine-900/20 bg-white px-4 py-2.5 text-sm text-wine-950 placeholder:text-wine-800/40 focus:border-gold-600 focus:outline-none focus:ring-2 focus:ring-gold-400/35"
-                    />
+                    <label for="parish" class="block text-xs font-bold tracking-wide text-wine-900 uppercase">Nazwa parafii / kościoła *</label>
+                    <input id="parish" name="parafia" type="text" required placeholder="np. Parafia pw. Św. Józefa" class="mt-1.5 w-full rounded-xl border border-wine-900/20 bg-white px-4 py-2.5 text-sm text-wine-950 placeholder:text-wine-800/40 focus:border-gold-600 focus:outline-none focus:ring-2 focus:ring-gold-400/35" />
                   </div>
-
                   <div>
-                    <label for="city" class="block text-xs font-bold tracking-wide text-wine-900 uppercase">
-                      Miejscowość *
-                    </label>
-                    <input
-                      id="city"
-                      name="miejscowosc"
-                      type="text"
-                      required
-                      placeholder="np. Łódź / Kraków / Poznań"
-                      class="mt-1.5 w-full rounded-xl border border-wine-900/20 bg-white px-4 py-2.5 text-sm text-wine-950 placeholder:text-wine-800/40 focus:border-gold-600 focus:outline-none focus:ring-2 focus:ring-gold-400/35"
-                    />
+                    <label for="city" class="block text-xs font-bold tracking-wide text-wine-900 uppercase">Miejscowość *</label>
+                    <input id="city" name="miejscowosc" type="text" required placeholder="np. Łódź / Kraków / Poznań" class="mt-1.5 w-full rounded-xl border border-wine-900/20 bg-white px-4 py-2.5 text-sm text-wine-950 placeholder:text-wine-800/40 focus:border-gold-600 focus:outline-none focus:ring-2 focus:ring-gold-400/35" />
                   </div>
                 </div>
 
                 <div class="grid gap-5 sm:grid-cols-2">
                   <div>
-                    <label for="dateTerm" class="block text-xs font-bold tracking-wide text-wine-900 uppercase">
-                      Proponowany termin / okres liturgiczny *
-                    </label>
-                    <input
-                      id="dateTerm"
-                      name="proponowany_termin"
-                      type="text"
-                      required
-                      placeholder="np. Wielki Post lub 22 marca"
-                      class="mt-1.5 w-full rounded-xl border border-wine-900/20 bg-white px-4 py-2.5 text-sm text-wine-950 placeholder:text-wine-800/40 focus:border-gold-600 focus:outline-none focus:ring-2 focus:ring-gold-400/35"
-                    />
+                    <label for="dateTerm" class="block text-xs font-bold tracking-wide text-wine-900 uppercase">Proponowany termin / okres liturgiczny *</label>
+                    <input id="dateTerm" name="proponowany_termin" type="text" required placeholder="np. Wielki Post lub 22 marca" class="mt-1.5 w-full rounded-xl border border-wine-900/20 bg-white px-4 py-2.5 text-sm text-wine-950 placeholder:text-wine-800/40 focus:border-gold-600 focus:outline-none focus:ring-2 focus:ring-gold-400/35" />
                   </div>
-
                   <div>
-                    <label for="showChoice" class="block text-xs font-bold tracking-wide text-wine-900 uppercase">
-                      Wybrany spektakl
-                    </label>
-                    <select
-                      id="showChoice"
-                      name="wybrany_spektakl"
-                      class="mt-1.5 w-full rounded-xl border border-wine-900/20 bg-white px-4 py-2.5 text-sm text-wine-950 focus:border-gold-600 focus:outline-none focus:ring-2 focus:ring-gold-400/35"
-                    >
+                    <label for="showChoice" class="block text-xs font-bold tracking-wide text-wine-900 uppercase">Wybrany spektakl</label>
+                    <select id="showChoice" name="wybrany_spektakl" class="mt-1.5 w-full rounded-xl border border-wine-900/20 bg-white px-4 py-2.5 text-sm text-wine-950 focus:border-gold-600 focus:outline-none focus:ring-2 focus:ring-gold-400/35">
                       <option value="Do uzgodnienia z zespołem">Do uzgodnienia z zespołem</option>
-                      <option value="Pasja">„Pasja”</option>
                       <option value="Miałem taki sen...">„Miałem taki sen...”</option>
+                      <option value="Pokój ludziom dobrej woli">„Pokój ludziom dobrej woli”</option>
+                      <option value="Pasja">„Pasja”</option>
                       <option value="Głos z Pustyni — Powrót do Źródła">„Głos z Pustyni — Powrót do Źródła”</option>
                       <option value="Dom Ojca — Przypowieść o Przebaczeniu">„Dom Ojca — Przypowieść o Przebaczeniu”</option>
                     </select>
@@ -1471,70 +1202,34 @@
 
                 <div class="grid gap-5 sm:grid-cols-2">
                   <div>
-                    <label for="personName" class="block text-xs font-bold tracking-wide text-wine-900 uppercase">
-                      Imię i nazwisko / funkcja
-                    </label>
-                    <input
-                      id="personName"
-                      name="osoba_kontaktowa"
-                      type="text"
-                      placeholder="np. ks. Jan Kowalski / animator"
-                      class="mt-1.5 w-full rounded-xl border border-wine-900/20 bg-white px-4 py-2.5 text-sm text-wine-950 placeholder:text-wine-800/40 focus:border-gold-600 focus:outline-none focus:ring-2 focus:ring-gold-400/35"
-                    />
+                    <label for="personName" class="block text-xs font-bold tracking-wide text-wine-900 uppercase">Imię i nazwisko / funkcja</label>
+                    <input id="personName" name="osoba_kontaktowa" type="text" placeholder="np. ks. Jan Kowalski / animator" class="mt-1.5 w-full rounded-xl border border-wine-900/20 bg-white px-4 py-2.5 text-sm text-wine-950 placeholder:text-wine-800/40 focus:border-gold-600 focus:outline-none focus:ring-2 focus:ring-gold-400/35" />
                   </div>
-
                   <div>
-                    <label for="contactBack" class="block text-xs font-bold tracking-wide text-wine-900 uppercase">
-                      Telefon lub adres e-mail *
-                    </label>
-                    <input
-                      id="contactBack"
-                      name="kontakt_zwrotny"
-                      type="text"
-                      required
-                      placeholder="np. 601 234 567 lub parafia@domena.pl"
-                      class="mt-1.5 w-full rounded-xl border border-wine-900/20 bg-white px-4 py-2.5 text-sm text-wine-950 placeholder:text-wine-800/40 focus:border-gold-600 focus:outline-none focus:ring-2 focus:ring-gold-400/35"
-                    />
+                    <label for="contactBack" class="block text-xs font-bold tracking-wide text-wine-900 uppercase">Telefon lub adres e-mail *</label>
+                    <input id="contactBack" name="kontakt_zwrotny" type="text" required placeholder="np. 601 234 567 lub parafia@domena.pl" class="mt-1.5 w-full rounded-xl border border-wine-900/20 bg-white px-4 py-2.5 text-sm text-wine-950 placeholder:text-wine-800/40 focus:border-gold-600 focus:outline-none focus:ring-2 focus:ring-gold-400/35" />
                   </div>
                 </div>
 
                 <div>
-                  <label for="notes" class="block text-xs font-bold tracking-wide text-wine-900 uppercase">
-                    Wiadomość / szczegóły spotkania
-                  </label>
-                  <textarea
-                    id="notes"
-                    name="wiadomosc"
-                    rows="3"
-                    placeholder="np. spektakl po wieczornej Mszy św. o godz. 18:00, spotkanie dla młodzieży bierzmowanej..."
-                    class="mt-1.5 w-full rounded-xl border border-wine-900/20 bg-white px-4 py-2.5 text-sm text-wine-950 placeholder:text-wine-800/40 focus:border-gold-600 focus:outline-none focus:ring-2 focus:ring-gold-400/35"
-                  ></textarea>
+                  <label for="notes" class="block text-xs font-bold tracking-wide text-wine-900 uppercase">Wiadomość / szczegóły spotkania</label>
+                  <textarea id="notes" name="wiadomosc" rows="3" placeholder="np. spektakl po wieczornej Mszy św. o godz. 18:00, spotkanie dla młodzieży bierzmowanej..." class="mt-1.5 w-full rounded-xl border border-wine-900/20 bg-white px-4 py-2.5 text-sm text-wine-950 placeholder:text-wine-800/40 focus:border-gold-600 focus:outline-none focus:ring-2 focus:ring-gold-400/35"></textarea>
                 </div>
 
-                <!-- Klauzula informacyjna RODO -->
                 <div class="rounded-xl border border-wine-900/15 bg-parchment-100/85 p-3.5 text-xs leading-relaxed text-wine-800/85">
                   <label class="flex items-start gap-2.5 cursor-pointer">
                     <input type="checkbox" name="zgoda_rodo" required class="mt-0.5 h-4 w-4 rounded border-wine-900/30 text-wine-900 focus:ring-gold-500" />
-                    <span>
-                      Wyrażam zgodę na przetwarzanie podanych danych kontaktowych wyłącznie w celu udzielenia odpowiedzi na zapytanie i uzgodnienia organizacji spektaklu w parafii (zgodnie z RODO). *
-                    </span>
+                    <span>Wyrażam zgodę na przetwarzanie podanych danych kontaktowych wyłącznie w celu udzielenia odpowiedzi na zapytanie i uzgodnienia organizacji spektaklu w parafii (zgodnie z RODO). *</span>
                   </label>
                 </div>
 
-                <!-- Komunikat statusu wysyłki formularza -->
                 <div id="formStatusBox" role="status" aria-live="polite" class="hidden rounded-xl px-4 py-3 text-xs font-semibold sm:text-sm"></div>
 
                 <div class="flex flex-col gap-3 pt-1 sm:flex-row sm:items-center sm:justify-between">
-                  <button
-                    id="submitFormBtn"
-                    type="submit"
-                    class="inline-flex items-center justify-center gap-2 rounded-xl border border-gold-600 bg-wine-900 px-6 py-3.5 text-sm font-bold text-parchment-50 shadow-md transition hover:bg-wine-800"
-                  >
+                  <button id="submitFormBtn" type="submit" class="inline-flex items-center justify-center gap-2 rounded-xl border border-gold-600 bg-wine-900 px-6 py-3.5 text-sm font-bold text-parchment-50 shadow-md transition hover:bg-wine-800">
                     <span>Wyślij zaproszenie</span>
                     <span>→</span>
                   </button>
-                  <span class="text-[11px] text-wine-800/70">
-                  </span>
                 </div>
               </form>
             </div>
@@ -1545,18 +1240,11 @@
     </section>
   </main>
 
-  <!-- ===================================================================== -->
-  <!-- STOPKA                                                                -->
-  <!-- ===================================================================== -->
   <footer class="border-t border-gold-400/25 bg-wine-950 py-10 text-parchment-200/80">
     <div class="mx-auto flex max-w-7xl flex-col items-center justify-between gap-6 px-4 text-center sm:px-6 md:flex-row md:text-left lg:px-8">
       <div>
-        <div class="font-display text-base font-bold tracking-[0.16em] text-parchment-50">
-          VOX DEI — TEATR GENEZJUSZ
-        </div>
-        <p class="mt-1 text-xs text-parchment-200/70">
-          Ewangelizujący teatr objazdowy dla parafii i kościołów • Wszelkie prawa zastrzeżone.
-        </p>
+        <div class="font-display text-base font-bold tracking-[0.16em] text-parchment-50">VOX DEI — TEATR GENEZJUSZ</div>
+        <p class="mt-1 text-xs text-parchment-200/70">Ewangelizujący teatr objazdowy dla parafii i kościołów • Wszelkie prawa zastrzeżone.</p>
       </div>
 
       <div class="flex flex-wrap items-center justify-center gap-5 text-xs font-medium">
@@ -1583,15 +1271,15 @@
     <div class="relative max-h-[90vh] w-full max-w-2xl overflow-y-auto rounded-2xl border border-gold-400/50 bg-parchment-50 p-6 text-wine-950 shadow-sacral sm:p-8">
       <div class="flex items-start justify-between gap-4 border-b border-wine-900/15 pb-4">
         <div>
-          <span id="showModalBadge" class="inline-block rounded-full bg-wine-900 px-3 py-1 text-[11px] font-bold tracking-wider text-gold-300 uppercase">
+          <span
+            id="showModalBadge"
+            class="inline-block rounded-full px-3 py-1 text-[11px] font-bold tracking-wider uppercase transition-colors"
+            style="background-color: #3B0D14; border: 1px solid #5F1823; color: #FBF8F3;"
+          >
             Kategoria
           </span>
-          <h3 id="showModalTitle" class="mt-2 font-serif text-3xl font-bold text-wine-900">
-            Tytuł spektaklu
-          </h3>
-          <p id="showModalSubtitle" class="font-serif text-base italic text-gold-600">
-            Podtytuł
-          </p>
+          <h3 id="showModalTitle" class="mt-2 font-serif text-3xl font-bold text-wine-900">Tytuł spektaklu</h3>
+          <p id="showModalSubtitle" class="font-serif text-base italic text-gold-600">Podtytuł</p>
         </div>
         <button
           type="button"
@@ -1636,33 +1324,17 @@
       </div>
 
       <div class="mt-7 flex flex-col gap-3 border-t border-wine-900/15 pt-5 sm:flex-row sm:justify-end">
-        <button
-          type="button"
-          onclick="closeShowModal()"
-          class="rounded-xl border border-wine-900/25 bg-white px-4 py-2.5 text-sm font-semibold text-wine-900 hover:bg-parchment-100"
-        >
-          Zamknij
-        </button>
-        <button
-          type="button"
-          id="showModalInviteBtn"
-          class="rounded-xl border border-gold-600 bg-wine-900 px-5 py-2.5 text-sm font-bold text-parchment-50 hover:bg-wine-800"
-        >
-          Zaproś ten spektakl do parafii →
-        </button>
+        <button type="button" onclick="closeShowModal()" class="rounded-xl border border-wine-900/25 bg-white px-4 py-2.5 text-sm font-semibold text-wine-900 hover:bg-parchment-100">Zamknij</button>
+        <button type="button" id="showModalInviteBtn" class="rounded-xl border border-gold-600 bg-wine-900 px-5 py-2.5 text-sm font-bold text-parchment-50 hover:bg-wine-800">Zaproś ten spektakl do parafii →</button>
       </div>
     </div>
   </div>
 
-  <!-- ===================================================================== -->
-  <!-- LEKKI VANILLA JS (MENU MOBILNE, FILTRY, MODAL, KOPIOWANIE, WEB3FORMS) -->
-  <!-- ===================================================================== -->
   <script>
-   // 1. Dane szczegółowe spektakli do modala (z kolorami kategorii)
-    const modalBadgeThemes = {
-      'boze-narodzenie': 'bg-blue-950 text-parchment-50 border border-blue-900',
-      'wielki-post':     'bg-purple-900 text-parchment-50 border border-purple-800',
-      'rekolekcje':      'bg-red-900 text-parchment-50 border border-red-800',
+    const modalBadgeColors = {
+      'boze-narodzenie': { bg: '#172554', border: '#1E3A8A', color: '#FBF8F3' }, // niebieski / granat
+      'wielki-post':     { bg: '#4C1D95', border: '#6D28D9', color: '#FBF8F3' }, // fiolet
+      'rekolekcje':      { bg: '#7F1D1D', border: '#B91C1C', color: '#FBF8F3' }, // czerwień / karmazyn
     };
 
     const showsCatalog = {
@@ -1778,7 +1450,7 @@
 
     showsCatalog['pokój'] = showsCatalog['pokoj-ludziom-dobrej-woli'];
 
-    // 2. Menu mobilne
+    // Menu mobilne
     const mobileMenuBtn = document.getElementById('mobileMenuBtn');
     const mobileMenu = document.getElementById('mobileMenu');
     const hamburgerIcon = document.getElementById('hamburgerIcon');
@@ -1801,7 +1473,7 @@
       });
     });
 
-    // 3. Filtrowanie spektakli po stronie przeglądarki
+    // Filtrowanie spektakli
     const filterButtons = document.querySelectorAll('.filter-btn');
     const showCards = document.querySelectorAll('.show-card');
 
@@ -1810,11 +1482,16 @@
         const selectedCategory = btn.getAttribute('data-filter');
 
         filterButtons.forEach((b) => {
-          b.className =
-            'filter-btn rounded-xl border border-wine-900/25 bg-parchment-50 px-3.5 py-2 text-xs font-semibold tracking-wide text-wine-900 transition hover:border-wine-900/60 sm:text-sm';
+          const isActive = b === btn;
+          b.classList.toggle('border-wine-900', isActive);
+          b.classList.toggle('bg-wine-900', isActive);
+          b.classList.toggle('text-parchment-50', isActive);
+          b.classList.toggle('font-bold', isActive);
+          b.classList.toggle('border-wine-900/25', !isActive);
+          b.classList.toggle('bg-parchment-50', !isActive);
+          b.classList.toggle('text-wine-900', !isActive);
+          b.classList.toggle('font-semibold', !isActive);
         });
-        btn.className =
-          'filter-btn rounded-xl border border-wine-900 bg-wine-900 px-3.5 py-2 text-xs font-bold tracking-wide text-parchment-50 transition sm:text-sm';
 
         showCards.forEach((card) => {
           const category = card.getAttribute('data-category');
@@ -1827,15 +1504,25 @@
       });
     });
 
-    // 4. Modal szczegółów spektaklu
+    // Modal szczegółów spektaklu
     const showModal = document.getElementById('showModal');
+    const showModalBadge = document.getElementById('showModalBadge');
     const showModalInviteBtn = document.getElementById('showModalInviteBtn');
+
+    function applyModalBadgeColor(theme) {
+      const palette = modalBadgeColors[theme] || { bg: '#3B0D14', border: '#5F1823', color: '#FBF8F3' };
+      showModalBadge.style.backgroundColor = palette.bg;
+      showModalBadge.style.border = `1px solid ${palette.border}`;
+      showModalBadge.style.color = palette.color;
+    }
 
     function openShowModal(showKey) {
       const data = showsCatalog[showKey];
       if (!data) return;
 
-      document.getElementById('showModalBadge').textContent = data.badge;
+      showModalBadge.textContent = data.badge;
+      applyModalBadgeColor(data.theme);
+
       document.getElementById('showModalTitle').textContent = data.title;
       document.getElementById('showModalSubtitle').textContent = data.subtitle;
       document.getElementById('showModalDescription').textContent = data.description;
@@ -1896,35 +1583,7 @@
       if (contactSection) contactSection.scrollIntoView({ behavior: 'smooth' });
     }
 
-    // 5. Kopiowanie numeru konta do schowka jednym kliknięciem
-    function copyBankAccount() {
-      const rawAccount = document.getElementById('bankAccountNumber').textContent || '';
-      const cleanAccount = rawAccount.replace(/\s+/g, '');
-      const feedbackEl = document.getElementById('copyFeedback');
-      const btnTextEl = document.getElementById('copyAccountBtnText');
-
-      const tempInput = document.createElement('input');
-      tempInput.value = cleanAccount;
-      document.body.appendChild(tempInput);
-      tempInput.select();
-      tempInput.setSelectionRange(0, 99999);
-
-      try {
-        document.execCommand('copy');
-        feedbackEl.classList.remove('hidden');
-        btnTextEl.textContent = 'Skopiowano!';
-        setTimeout(() => {
-          btnTextEl.textContent = 'Kopiuj numer konta';
-        }, 3000);
-      } catch (err) {
-        feedbackEl.textContent = 'Zaznacz i skopiuj numer konta ręcznie: ' + cleanAccount;
-        feedbackEl.classList.remove('hidden');
-      } finally {
-        document.body.removeChild(tempInput);
-      }
-    }
-
-    // 6. Obsługa wysyłki formularza Web3Forms (AJAX z zachowaniem klasycznego action/method)
+    // Obsługa wysyłki formularza Web3Forms
     const contactForm = document.getElementById('contactForm');
     const formStatusBox = document.getElementById('formStatusBox');
     const submitFormBtn = document.getElementById('submitFormBtn');
@@ -1935,12 +1594,11 @@
       const accessKeyInput = contactForm.querySelector('input[name="access_key"]');
       const keyVal = accessKeyInput ? accessKeyInput.value.trim() : '';
 
-      // Jeśli klucz Web3Forms nie został jeszcze podmieniony przez właściciela strony
       if (!keyVal || keyVal === 'TWÓJ_KLUCZ_WEB3FORMS') {
         formStatusBox.className =
           'rounded-xl border border-amber-700/35 bg-amber-50 px-4 py-3 text-xs font-semibold text-amber-950 sm:text-sm';
         formStatusBox.textContent =
-          'Formularz jest gotowy technicznie — aby wiadomości trafiały na e-mail teatru, wpisz swój bezpłatny klucz z web3forms.com w polu access_key w pliku index.html (lub napisz bezpośrednio na adres e-mail obok).';
+          'Formularz jest gotowy technicznie — wpisz swój klucz z web3forms.com w polu access_key.';
         formStatusBox.classList.remove('hidden');
         return;
       }
@@ -1982,4 +1640,3 @@
   </script>
 </body>
 </html>
-
