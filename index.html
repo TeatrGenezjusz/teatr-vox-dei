@@ -103,6 +103,7 @@
       #wsparcie,
       #kontakt,
       #showModal,
+      #privacyModal,
       .no-print {
         display: none !important;
       }
@@ -185,7 +186,7 @@
           aria-label="Instagram Teatru Genezjusz"
           class="inline-flex h-9 w-9 items-center justify-center rounded-xl border border-[#C89D54]/40 bg-[#3B0D14]/60 text-[#F3ECE0] transition hover:border-[#C89D54] hover:text-[#C89D54]"
         >
-          <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+          <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
             <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
             <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
             <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
@@ -349,7 +350,7 @@
       </div>
     </section>
 
-  <!-- =================================================================== -->
+    <!-- =================================================================== -->
     <!-- 3. SPEKTAKLE (REPERTUAR Z FILTRAMI I MODALEM SZCZEGÓŁÓW)            -->
     <!-- =================================================================== -->
     <section id="spektakle" class="parchment-surface border-y border-gold-400/45 py-16 sm:py-24">
@@ -616,7 +617,7 @@
         </div>
       </div>
     </section>
-    
+
     <!-- =================================================================== -->
     <!-- 4. O TEATRZE (MISJA EWANGELIZACYJNA, HISTORIA, AKTORZY I TWÓRCY)    -->
     <!-- =================================================================== -->
@@ -855,6 +856,7 @@
                     <input type="checkbox" name="zgoda_rodo" value="Tak" required class="mt-0.5 h-4 w-4 shrink-0 rounded border border-[#C89D54]/40 bg-black/25 accent-[#C89D54] cursor-pointer" />
                     <span class="text-xs leading-relaxed text-[#F3ECE0]/75">
                       Wyrażam zgodę na przetwarzanie moich danych osobowych przez Vox Dei — Teatr Genezjusz w celu kontaktu i rozpatrzenia zgłoszenia na casting (zgodnie z RODO). *
+                      <button type="button" onclick="openPrivacyModal(event)" class="font-semibold underline text-[#E0B973] hover:text-[#F3ECE0]">Polityka prywatności</button>.
                     </span>
                   </label>
                 </div>
@@ -1224,7 +1226,10 @@
                 <div class="rounded-xl border border-wine-900/15 bg-parchment-100/85 p-3.5 text-xs leading-relaxed text-wine-800/85">
                   <label class="flex items-start gap-2.5 cursor-pointer">
                     <input type="checkbox" name="zgoda_rodo" required class="mt-0.5 h-4 w-4 rounded border-wine-900/30 text-wine-900 focus:ring-gold-500" />
-                    <span>Wyrażam zgodę na przetwarzanie podanych danych kontaktowych wyłącznie w celu udzielenia odpowiedzi na zapytanie i uzgodnienia organizacji spektaklu w parafii (zgodnie z RODO). *</span>
+                    <span>
+                      Wyrażam zgodę na przetwarzanie podanych danych kontaktowych wyłącznie w celu udzielenia odpowiedzi na zapytanie i uzgodnienia organizacji spektaklu w parafii (zgodnie z RODO). *
+                      <button type="button" onclick="openPrivacyModal(event)" class="font-semibold underline text-wine-900 hover:text-gold-600">Polityka prywatności</button>.
+                    </span>
                   </label>
                 </div>
 
@@ -1245,7 +1250,7 @@
     </section>
   </main>
 
- <footer class="border-t border-gold-400/25 bg-wine-950 py-10 text-parchment-200/80">
+  <footer class="border-t border-gold-400/25 bg-wine-950 py-10 text-parchment-200/80">
     <div class="mx-auto flex max-w-7xl flex-col items-center justify-between gap-6 px-4 text-center sm:px-6 md:flex-row md:text-left lg:px-8">
       <div>
         <div class="font-display text-base font-bold tracking-[0.16em] text-parchment-50">VOX DEI — TEATR GENEZJUSZ</div>
@@ -1259,6 +1264,7 @@
         <a href="#dla-parafii" class="hover:text-gold-300">Dla parafii</a>
         <a href="#wsparcie" class="hover:text-gold-300">Wsparcie</a>
         <a href="#kontakt" class="hover:text-gold-300">Kontakt</a>
+        <a href="#polityka-prywatnosci" onclick="openPrivacyModal(event)" class="hover:text-gold-300">Polityka prywatności</a>
         <a
           href="https://www.instagram.com/teatrgenezjusz/"
           target="_blank"
@@ -1275,6 +1281,7 @@
       </div>
     </div>
   </footer>
+
   <!-- ===================================================================== -->
   <!-- MODAL SZCZEGÓŁÓW SPEKTAKLU I SCENOPISU                                -->
   <!-- ===================================================================== -->
@@ -1346,7 +1353,7 @@
       </div>
     </div>
   </div>
-  
+
   <!-- ===================================================================== -->
   <!-- MODAL POLITYKI PRYWATNOŚCI (RODO)                                     -->
   <!-- ===================================================================== -->
@@ -1596,10 +1603,17 @@
       });
     });
 
-    // Modal szczegółów spektaklu
+    // Modale (spektakl + polityka prywatności)
     const showModal = document.getElementById('showModal');
+    const privacyModal = document.getElementById('privacyModal');
     const showModalBadge = document.getElementById('showModalBadge');
     const showModalInviteBtn = document.getElementById('showModalInviteBtn');
+
+    function syncBodyScroll() {
+      const showOpen = showModal && !showModal.classList.contains('hidden');
+      const privacyOpen = privacyModal && !privacyModal.classList.contains('hidden');
+      document.body.style.overflow = (showOpen || privacyOpen) ? 'hidden' : '';
+    }
 
     function applyModalBadgeColor(theme) {
       const palette = modalBadgeColors[theme] || { bg: '#3B0D14', border: '#5F1823', color: '#FBF8F3' };
@@ -1646,21 +1660,47 @@
 
       showModal.classList.remove('hidden');
       showModal.classList.add('flex');
-      document.body.style.overflow = 'hidden';
+      syncBodyScroll();
     }
 
     function closeShowModal() {
       showModal.classList.add('hidden');
       showModal.classList.remove('flex');
-      document.body.style.overflow = '';
+      syncBodyScroll();
+    }
+
+    function openPrivacyModal(e) {
+      if (e) e.preventDefault();
+      if (!privacyModal) return;
+      privacyModal.classList.remove('hidden');
+      privacyModal.classList.add('flex');
+      syncBodyScroll();
+    }
+
+    function closePrivacyModal() {
+      if (!privacyModal) return;
+      privacyModal.classList.add('hidden');
+      privacyModal.classList.remove('flex');
+      syncBodyScroll();
     }
 
     showModal.addEventListener('click', (e) => {
       if (e.target === showModal) closeShowModal();
     });
 
+    if (privacyModal) {
+      privacyModal.addEventListener('click', (e) => {
+        if (e.target === privacyModal) closePrivacyModal();
+      });
+    }
+
     document.addEventListener('keydown', (e) => {
-      if (e.key === 'Escape') closeShowModal();
+      if (e.key !== 'Escape') return;
+      if (privacyModal && !privacyModal.classList.contains('hidden')) {
+        closePrivacyModal();
+      } else if (showModal && !showModal.classList.contains('hidden')) {
+        closeShowModal();
+      }
     });
 
     function inviteForShow(showTitle) {
