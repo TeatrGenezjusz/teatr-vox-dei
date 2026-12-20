@@ -390,7 +390,7 @@
       </div>
     </section>
 
-    <!-- =================================================================== -->
+   <!-- =================================================================== -->
     <!-- 3. SPEKTAKLE (REPERTUAR Z FILTRAMI I MODALEM SZCZEGÓŁÓW)            -->
     <!-- =================================================================== -->
     <section id="spektakle" class="parchment-surface border-y border-gold-400/45 py-16 sm:py-24">
@@ -403,7 +403,7 @@
               Spektakle przygotowane do przestrzeni świątyni
             </h2>
             <p class="mt-3 text-sm leading-relaxed text-wine-800/85 sm:text-base">
-              Każde przedstawienie tworzymy tak, aby mogło wybrzmieć przed prezbiterium, w nawie kościoła lub w salce parafialnej — bez ingerencji w liturgię i z prostym zapleczem technicznym.
+              Każde przedstawienie dopasowujemy do możliwości kościoła lub domu parafialnego — bez ingerencji w liturgię i bez własnego zaplecza technicznego.
             </p>
           </div>
 
@@ -412,313 +412,248 @@
             <button
               type="button"
               data-filter="all"
-              class="filter-btn rounded-xl border border-wine-900 bg-wine-900 px-3.5 py-2 text-xs font-bold tracking-wide text-parchment-50 transition sm:text-sm"
+              class="filter-btn inline-flex items-center gap-2 rounded-xl border border-wine-900 bg-wine-900 px-3.5 py-2 text-xs font-bold tracking-wide text-parchment-50 transition sm:text-sm"
             >
-              Wszystkie
-            </button>
-            <button
-              type="button"
-              data-filter="wielki-post"
-              class="filter-btn rounded-xl border border-wine-900/25 bg-parchment-50 px-3.5 py-2 text-xs font-semibold tracking-wide text-wine-900 transition hover:border-wine-900/60 sm:text-sm"
-            >
-              Wielki Post i Pasja
+              <span>Wszystkie</span>
             </button>
             <button
               type="button"
               data-filter="boze-narodzenie"
-              class="filter-btn rounded-xl border border-wine-900/25 bg-parchment-50 px-3.5 py-2 text-xs font-semibold tracking-wide text-wine-900 transition hover:border-wine-900/60 sm:text-sm"
+              class="filter-btn inline-flex items-center gap-2 rounded-xl border border-wine-900/25 bg-parchment-50 px-3.5 py-2 text-xs font-semibold tracking-wide text-wine-900 transition hover:border-blue-900/60 sm:text-sm"
             >
-              Boże Narodzenie i Jasełka
+              <span class="h-2 w-2 rounded-full bg-blue-900"></span>
+              <span>Boże Narodzenie i Jasełka</span>
+            </button>
+            <button
+              type="button"
+              data-filter="wielki-post"
+              class="filter-btn inline-flex items-center gap-2 rounded-xl border border-wine-900/25 bg-parchment-50 px-3.5 py-2 text-xs font-semibold tracking-wide text-wine-900 transition hover:border-purple-800/60 sm:text-sm"
+            >
+              <span class="h-2 w-2 rounded-full bg-purple-800"></span>
+              <span>Wielki Post i Pasja</span>
             </button>
             <button
               type="button"
               data-filter="rekolekcje"
-              class="filter-btn rounded-xl border border-wine-900/25 bg-parchment-50 px-3.5 py-2 text-xs font-semibold tracking-wide text-wine-900 transition hover:border-wine-900/60 sm:text-sm"
+              class="filter-btn inline-flex items-center gap-2 rounded-xl border border-wine-900/25 bg-parchment-50 px-3.5 py-2 text-xs font-semibold tracking-wide text-wine-900 transition hover:border-red-800/60 sm:text-sm"
             >
-              Rekolekcje i Ewangelizacja
+              <span class="h-2 w-2 rounded-full bg-red-800"></span>
+              <span>Rekolekcje i Ewangelizacja</span>
             </button>
           </div>
         </div>
 
-        <!-- Karty spektakli -->
-        <div id="showsGrid" class="mt-10 grid gap-7 md:grid-cols-2">
+        <!-- Kompaktowa lista wierszy (Opcja 1 / afisz) -->
+        <div id="showsGrid" class="mt-10 divide-y divide-gold-500/25 overflow-hidden rounded-2xl border border-gold-500/35 bg-parchment-50 shadow-md">
 
-          <!-- Spektakl 1 -->
+          <!-- 1. Boże Narodzenie / Adwent (niebieski / granat) -->
           <article
-            data-category="wielki-post"
-            class="show-card flex flex-col justify-between rounded-2xl border border-gold-500/35 bg-parchment-50 p-6 shadow-md transition hover:-translate-y-0.5 hover:border-gold-600/65 hover:shadow-xl sm:p-7"
+            data-category="boze-narodzenie"
+            class="show-card flex flex-col gap-4 border-l-4 border-l-blue-900 px-5 py-5 transition hover:bg-parchment-100/80 sm:px-6 lg:flex-row lg:items-center lg:justify-between"
           >
-            <div>
-              <div class="flex flex-wrap items-center justify-between gap-2">
-                <span class="rounded-full bg-wine-900 px-3 py-1 text-[11px] font-bold tracking-wider text-gold-300 uppercase">
-                  Wielki Post i Pasja
+            <div class="min-w-0 flex-1">
+              <div class="flex flex-wrap items-center gap-2 text-xs">
+                <span class="inline-flex items-center gap-1.5 rounded-full bg-blue-950 px-2.5 py-0.5 font-bold tracking-wider text-parchment-50 uppercase">
+                  <span class="h-1.5 w-1.5 rounded-full bg-parchment-50/85"></span>
+                  Boże Narodzenie i Jasełka
                 </span>
-                <span class="text-xs font-semibold text-wine-800/75">Czas trwania: ok. 70 min</span>
+                <span class="font-semibold text-wine-800/75">ok. 60 min</span>
+                <span class="text-gold-600">•</span>
+                <span class="font-medium text-wine-900/80">Młodzież i dorośli</span>
               </div>
-
-              <h3 class="mt-4 font-serif text-3xl font-bold text-wine-900">
-                „Pasja”
+              <h3 class="mt-1.5 font-serif text-2xl font-bold text-wine-900 sm:text-[1.7rem]">
+                „Miałem taki sen…”
               </h3>
-              <p class="mt-1 font-serif text-lg italic text-gold-600">
-                Skupione misterium pasyjne łączące słowo, ciszę i nastrojowe światło
+              <p class="mt-0.5 text-sm text-wine-800/85 lg:truncate">
+                Poruszająca opowieść o zagubieniu, spotkaniu i nadziei w drodze — trzech mężczyzn i nocne wezwanie.
               </p>
-
-              <p class="mt-3 text-sm leading-relaxed text-wine-800/90">
-                To poruszająca historia ostatnich dni życia Jezusa Chrystusa – Jego cierpienia, drogi krzyżowej, śmierci na krzyżu i chwalebnego Zmartwychwstania. Opowieść o bezgranicznej miłości, ofierze i zwycięstwie nad śmiercią.
-              </p>
-
-              <dl class="mt-5 grid gap-2.5 border-t border-wine-900/10 pt-4 text-xs text-wine-900 sm:grid-cols-2">
-                <div class="rounded-xl bg-parchment-100/80 p-3">
-                  <dt class="font-bold text-wine-800/70 uppercase">Grupa docelowa</dt>
-                  <dd class="mt-0.5 font-semibold">Dorośli, młodzież (15+), wspólnoty parafialne</dd>
-                </div>
-                <div class="rounded-xl bg-parchment-100/80 p-3">
-                  <dt class="font-bold text-wine-800/70 uppercase">Wymagania techniczne</dt>
-                  <dd class="mt-0.5 font-semibold">Przestrzeń 4×3 m, ok. 90 minut na przygotowanie się.</dd>
-                </div>
-              </dl>
             </div>
 
-            <div class="mt-6 flex flex-wrap items-center gap-3 pt-2">
+            <div class="flex shrink-0 flex-wrap items-center gap-2.5">
+              <button
+                type="button"
+                onclick="openShowModal('sen')"
+                class="rounded-xl border border-wine-900 bg-wine-900 px-4 py-2 text-xs font-bold text-parchment-50 transition hover:bg-wine-800 sm:text-sm"
+              >
+                Szczegóły i scenopis
+              </button>
+              <button
+                type="button"
+                onclick="inviteForShow('Miałem taki sen')"
+                class="rounded-xl border border-gold-600/50 bg-gold-400/20 px-4 py-2 text-xs font-bold text-wine-900 transition hover:bg-gold-400/35 sm:text-sm"
+              >
+                Zaproś
+              </button>
+            </div>
+          </article>
+
+          <!-- 2. Boże Narodzenie / Adwent (niebieski / granat) -->
+          <article
+            data-category="boze-narodzenie"
+            class="show-card flex flex-col gap-4 border-l-4 border-l-blue-900 px-5 py-5 transition hover:bg-parchment-100/80 sm:px-6 lg:flex-row lg:items-center lg:justify-between"
+          >
+            <div class="min-w-0 flex-1">
+              <div class="flex flex-wrap items-center gap-2 text-xs">
+                <span class="inline-flex items-center gap-1.5 rounded-full bg-blue-950 px-2.5 py-0.5 font-bold tracking-wider text-parchment-50 uppercase">
+                  <span class="h-1.5 w-1.5 rounded-full bg-parchment-50/85"></span>
+                  Boże Narodzenie i Jasełka
+                </span>
+                <span class="font-semibold text-wine-800/75">ok. 45 min</span>
+                <span class="text-gold-600">•</span>
+                <span class="font-medium text-wine-900/80">Młodzież i dorośli</span>
+              </div>
+              <h3 class="mt-1.5 font-serif text-2xl font-bold text-wine-900 sm:text-[1.7rem]">
+                „Pokój ludziom dobrej woli”
+              </h3>
+              <p class="mt-0.5 text-sm text-wine-800/85 lg:truncate">
+                Opowieść o poszukiwaniu pokoju, spotkaniu i nadziei w przestrzeni świątyni.
+              </p>
+            </div>
+
+            <div class="flex shrink-0 flex-wrap items-center gap-2.5">
+              <button
+                type="button"
+                onclick="openShowModal('sen')"
+                class="rounded-xl border border-wine-900 bg-wine-900 px-4 py-2 text-xs font-bold text-parchment-50 transition hover:bg-wine-800 sm:text-sm"
+              >
+                Szczegóły i scenopis
+              </button>
+              <button
+                type="button"
+                onclick="inviteForShow('Miałem taki sen')"
+                class="rounded-xl border border-gold-600/50 bg-gold-400/20 px-4 py-2 text-xs font-bold text-wine-900 transition hover:bg-gold-400/35 sm:text-sm"
+              >
+                Zaproś
+              </button>
+            </div>
+          </article>
+
+          <!-- 3. Wielki Post (fiolet) -->
+          <article
+            data-category="wielki-post"
+            class="show-card flex flex-col gap-4 border-l-4 border-l-purple-800 px-5 py-5 transition hover:bg-parchment-100/80 sm:px-6 lg:flex-row lg:items-center lg:justify-between"
+          >
+            <div class="min-w-0 flex-1">
+              <div class="flex flex-wrap items-center gap-2 text-xs">
+                <span class="inline-flex items-center gap-1.5 rounded-full bg-purple-900 px-2.5 py-0.5 font-bold tracking-wider text-parchment-50 uppercase">
+                  <span class="h-1.5 w-1.5 rounded-full bg-parchment-50/85"></span>
+                  Wielki Post i Pasja
+                </span>
+                <span class="font-semibold text-wine-800/75">ok. 70 min</span>
+                <span class="text-gold-600">•</span>
+                <span class="font-medium text-wine-900/80">Dorośli, młodzież (15+), wspólnoty</span>
+              </div>
+              <h3 class="mt-1.5 font-serif text-2xl font-bold text-wine-900 sm:text-[1.7rem]">
+                „Pasja”
+              </h3>
+              <p class="mt-0.5 text-sm text-wine-800/85 lg:truncate">
+                Skupione misterium pasyjne — historia ostatnich dni Jezusa, drogi krzyżowej i Zmartwychwstania.
+              </p>
+            </div>
+
+            <div class="flex shrink-0 flex-wrap items-center gap-2.5">
               <button
                 type="button"
                 onclick="openShowModal('Pasja')"
-                class="flex-1 rounded-xl border border-wine-900 bg-wine-900 px-4 py-2.5 text-xs font-bold text-parchment-50 transition hover:bg-wine-800 sm:text-sm"
+                class="rounded-xl border border-wine-900 bg-wine-900 px-4 py-2 text-xs font-bold text-parchment-50 transition hover:bg-wine-800 sm:text-sm"
               >
                 Szczegóły i scenopis
               </button>
               <button
                 type="button"
                 onclick="inviteForShow('Pasja')"
-                class="rounded-xl border border-gold-600/50 bg-gold-400/20 px-4 py-2.5 text-xs font-bold text-wine-900 transition hover:bg-gold-400/35 sm:text-sm"
+                class="rounded-xl border border-gold-600/50 bg-gold-400/20 px-4 py-2 text-xs font-bold text-wine-900 transition hover:bg-gold-400/35 sm:text-sm"
               >
-                Zaproś ten spektakl
+                Zaproś
               </button>
             </div>
           </article>
 
-          <!-- Spektakl 2 -->
-          <article
-            data-category="boze-narodzenie"
-            class="show-card flex flex-col justify-between rounded-2xl border border-gold-500/35 bg-parchment-50 p-6 shadow-md transition hover:-translate-y-0.5 hover:border-gold-600/65 hover:shadow-xl sm:p-7"
-          >
-            <div>
-              <div class="flex flex-wrap items-center justify-between gap-2">
-                <span class="rounded-full bg-gold-600 px-3 py-1 text-[11px] font-bold tracking-wider text-parchment-50 uppercase">
-                  Boże Narodzenie i Jasełka
-                </span>
-                <span class="text-xs font-semibold text-wine-800/75">Czas trwania: ok. 60 min</span>
-              </div>
-
-              <h3 class="mt-4 font-serif text-3xl font-bold text-wine-900">
-                ,,Miałem taki sen…”
-              </h3>
-              <p class="mt-1 font-serif text-lg italic text-gold-600">
-                Poruszająca opowieść o zagubieniu, spotkaniu i nadziei w drodze
-              </p>
-
-              <p class="mt-3 text-sm leading-relaxed text-wine-800/90">
-                Trzech mężczyzn, trzy różne problemy i jedna niezwykła podróż. Każdy z nich zmaga się z własnymi demonami, dopóki pewnej nocy nie ukazuje im się anioł, wskazując drogę do tajemniczego celu. Wyruszają w podróż, która może odmienić ich życie i pokazać, że nawet w największym zagubieniu można odnaleźć nadzieję.
-              </p>
-
-              <dl class="mt-5 grid gap-2.5 border-t border-wine-900/10 pt-4 text-xs text-wine-900 sm:grid-cols-2">
-                <div class="rounded-xl bg-parchment-100/80 p-3">
-                  <dt class="font-bold text-wine-800/70 uppercase">Grupa docelowa</dt>
-                  <dd class="mt-0.5 font-semibold">Młodzież i dorośli</dd>
-                </div>
-                <div class="rounded-xl bg-parchment-100/80 p-3">
-                  <dt class="font-bold text-wine-800/70 uppercase">Wymagania techniczne</dt>
-                  <dd class="mt-0.5 font-semibold">Przestrzeń 4×3 m, ok. 90 minut na przygotowanie się.</dd>
-                </div>
-              </dl>
-            </div>
-
-            <div class="mt-6 flex flex-wrap items-center gap-3 pt-2">
-              <button
-                type="button"
-                onclick="openShowModal('sen')"
-                class="flex-1 rounded-xl border border-wine-900 bg-wine-900 px-4 py-2.5 text-xs font-bold text-parchment-50 transition hover:bg-wine-800 sm:text-sm"
-              >
-                Szczegóły i scenopis
-              </button>
-              <button
-                type="button"
-                onclick="inviteForShow('Miałem taki sen')"
-                class="rounded-xl border border-gold-600/50 bg-gold-400/20 px-4 py-2.5 text-xs font-bold text-wine-900 transition hover:bg-gold-400/35 sm:text-sm"
-              >
-                Zaproś ten spektakl
-              </button>
-            </div>
-          </article>
-
-          <!-- Spektakl 3 -->
+          <!-- 4. Rekolekcje (czerwień / karmazyn) -->
           <article
             data-category="rekolekcje"
-            class="show-card flex flex-col justify-between rounded-2xl border border-gold-500/35 bg-parchment-50 p-6 shadow-md transition hover:-translate-y-0.5 hover:border-gold-600/65 hover:shadow-xl sm:p-7"
+            class="show-card flex flex-col gap-4 border-l-4 border-l-red-800 px-5 py-5 transition hover:bg-parchment-100/80 sm:px-6 lg:flex-row lg:items-center lg:justify-between"
           >
-            <div>
-              <div class="flex flex-wrap items-center justify-between gap-2">
-                <span class="rounded-full bg-wine-900 px-3 py-1 text-[11px] font-bold tracking-wider text-gold-300 uppercase">
+            <div class="min-w-0 flex-1">
+              <div class="flex flex-wrap items-center gap-2 text-xs">
+                <span class="inline-flex items-center gap-1.5 rounded-full bg-red-900 px-2.5 py-0.5 font-bold tracking-wider text-parchment-50 uppercase">
+                  <span class="h-1.5 w-1.5 rounded-full bg-parchment-50/85"></span>
                   Rekolekcje i Ewangelizacja
                 </span>
-                <span class="text-xs font-semibold text-wine-800/75">Czas trwania: ok. 50 min</span>
+                <span class="font-semibold text-wine-800/75">ok. 50 min</span>
+                <span class="text-gold-600">•</span>
+                <span class="font-medium text-wine-900/80">Dorośli, młodzież (15+), bierzmowani</span>
               </div>
-
-              <h3 class="mt-4 font-serif text-3xl font-bold text-wine-900">
+              <h3 class="mt-1.5 font-serif text-2xl font-bold text-wine-900 sm:text-[1.7rem]">
                 „Głos z Pustyni — Powrót do Źródła”
               </h3>
-              <p class="mt-1 font-serif text-lg italic text-gold-600">
-                Spektakl rekolekcyjny o zatrzymaniu w biegu i słuchaniu Słowa Bożego
+              <p class="mt-0.5 text-sm text-wine-800/85 lg:truncate">
+                Kameralny dramat rekolekcyjny o zatrzymaniu w biegu — dobre wprowadzenie do adoracji i spowiedzi.
               </p>
-
-              <p class="mt-3 text-sm leading-relaxed text-wine-800/90">
-                Kameralny dramat o człowieku zagubionym w codziennym hałasie, który na pustyni ciszy odnajduje głos Boga i odwagę nawrócenia. Znakomite wprowadzenie do wieczornej adoracji, spowiedzi rekolekcyjnej lub nauk stanowych dla parafian.
-              </p>
-
-              <dl class="mt-5 grid gap-2.5 border-t border-wine-900/10 pt-4 text-xs text-wine-900 sm:grid-cols-2">
-                <div class="rounded-xl bg-parchment-100/80 p-3">
-                  <dt class="font-bold text-wine-800/70 uppercase">Grupa docelowa</dt>
-                  <dd class="mt-0.5 font-semibold">Dorośli, młodzież (15+), bierzmowani</dd>
-                </div>
-                <div class="rounded-xl bg-parchment-100/80 p-3">
-                  <dt class="font-bold text-wine-800/70 uppercase">Wymagania techniczne</dt>
-                  <dd class="mt-0.5 font-semibold">Przestrzeń 3,5×3 m, ok. 90 minut na przygotowanie się.</dd>
-                </div>
-              </dl>
             </div>
 
-            <div class="mt-6 flex flex-wrap items-center gap-3 pt-2">
+            <div class="flex shrink-0 flex-wrap items-center gap-2.5">
               <button
                 type="button"
                 onclick="openShowModal('glos-z-pustyni')"
-                class="flex-1 rounded-xl border border-wine-900 bg-wine-900 px-4 py-2.5 text-xs font-bold text-parchment-50 transition hover:bg-wine-800 sm:text-sm"
+                class="rounded-xl border border-wine-900 bg-wine-900 px-4 py-2 text-xs font-bold text-parchment-50 transition hover:bg-wine-800 sm:text-sm"
               >
                 Szczegóły i scenopis
               </button>
               <button
                 type="button"
                 onclick="inviteForShow('Głos z Pustyni — Powrót do Źródła')"
-                class="rounded-xl border border-gold-600/50 bg-gold-400/20 px-4 py-2.5 text-xs font-bold text-wine-900 transition hover:bg-gold-400/35 sm:text-sm"
+                class="rounded-xl border border-gold-600/50 bg-gold-400/20 px-4 py-2 text-xs font-bold text-wine-900 transition hover:bg-gold-400/35 sm:text-sm"
               >
-                Zaproś ten spektakl
+                Zaproś
               </button>
             </div>
           </article>
 
-          <!-- Spektakl 4 -->
+          <!-- 5. Rekolekcje (czerwień / karmazyn) -->
           <article
             data-category="rekolekcje"
-            class="show-card flex flex-col justify-between rounded-2xl border border-gold-500/35 bg-parchment-50 p-6 shadow-md transition hover:-translate-y-0.5 hover:border-gold-600/65 hover:shadow-xl sm:p-7"
+            class="show-card flex flex-col gap-4 border-l-4 border-l-red-800 px-5 py-5 transition hover:bg-parchment-100/80 sm:px-6 lg:flex-row lg:items-center lg:justify-between"
           >
-            <div>
-              <div class="flex flex-wrap items-center justify-between gap-2">
-                <span class="rounded-full bg-wine-900 px-3 py-1 text-[11px] font-bold tracking-wider text-gold-300 uppercase">
+            <div class="min-w-0 flex-1">
+              <div class="flex flex-wrap items-center gap-2 text-xs">
+                <span class="inline-flex items-center gap-1.5 rounded-full bg-red-900 px-2.5 py-0.5 font-bold tracking-wider text-parchment-50 uppercase">
+                  <span class="h-1.5 w-1.5 rounded-full bg-parchment-50/85"></span>
                   Rekolekcje i Ewangelizacja
                 </span>
-                <span class="text-xs font-semibold text-wine-800/75">Czas trwania: ok. 45 min</span>
+                <span class="font-semibold text-wine-800/75">ok. 45 min</span>
+                <span class="text-gold-600">•</span>
+                <span class="font-medium text-wine-900/80">Rodziny, młodzież, wspólnoty</span>
               </div>
-
-              <h3 class="mt-4 font-serif text-3xl font-bold text-wine-900">
+              <h3 class="mt-1.5 font-serif text-2xl font-bold text-wine-900 sm:text-[1.7rem]">
                 „Dom Ojca — Przypowieść o Przebaczeniu”
               </h3>
-              <p class="mt-1 font-serif text-lg italic text-gold-600">
-                Poruszająca inscenizacja o miłosierdziu, pojednaniu i powrocie do domu
+              <p class="mt-0.5 text-sm text-wine-800/85 lg:truncate">
+                Współczesne spojrzenie na przypowieść o Miłosiernym Ojcu — o pojednaniu i powrocie do domu.
               </p>
-
-              <p class="mt-3 text-sm leading-relaxed text-wine-800/90">
-                Współczesne spojrzenie na ewangeliczną przypowieść o Miłosiernym Ojcu i dwóch synach. Spektakl porusza temat relacji w rodzinie, zranień i uzdrawiającej mocy przebaczenia, otwierając serca na sakrament pokuty i pojednania.
-              </p>
-
-              <dl class="mt-5 grid gap-2.5 border-t border-wine-900/10 pt-4 text-xs text-wine-900 sm:grid-cols-2">
-                <div class="rounded-xl bg-parchment-100/80 p-3">
-                  <dt class="font-bold text-wine-800/70 uppercase">Grupa docelowa</dt>
-                  <dd class="mt-0.5 font-semibold">Rodziny, młodzież, wspólnoty parafialne</dd>
-                </div>
-                <div class="rounded-xl bg-parchment-100/80 p-3">
-                  <dt class="font-bold text-wine-800/70 uppercase">Wymagania techniczne</dt>
-                  <dd class="mt-0.5 font-semibold">Przestrzeń 4×3 m, ok. 90 minut na przygotowanie się.</dd>
-                </div>
-              </dl>
             </div>
 
-            <div class="mt-6 flex flex-wrap items-center gap-3 pt-2">
+            <div class="flex shrink-0 flex-wrap items-center gap-2.5">
               <button
                 type="button"
                 onclick="openShowModal('dom-ojca')"
-                class="flex-1 rounded-xl border border-wine-900 bg-wine-900 px-4 py-2.5 text-xs font-bold text-parchment-50 transition hover:bg-wine-800 sm:text-sm"
+                class="rounded-xl border border-wine-900 bg-wine-900 px-4 py-2 text-xs font-bold text-parchment-50 transition hover:bg-wine-800 sm:text-sm"
               >
                 Szczegóły i scenopis
               </button>
               <button
                 type="button"
                 onclick="inviteForShow('Dom Ojca — Przypowieść o Przebaczeniu')"
-                class="rounded-xl border border-gold-600/50 bg-gold-400/20 px-4 py-2.5 text-xs font-bold text-wine-900 transition hover:bg-gold-400/35 sm:text-sm"
+                class="rounded-xl border border-gold-600/50 bg-gold-400/20 px-4 py-2 text-xs font-bold text-wine-900 transition hover:bg-gold-400/35 sm:text-sm"
               >
-                Zaproś ten spektakl
+                Zaproś
               </button>
             </div>
           </article>
-          
-          <!-- Spektakl 5 -->
-          <article
-            data-category="boze-narodzenie"
-            class="show-card flex flex-col justify-between rounded-2xl border border-gold-500/35 bg-parchment-50 p-6 shadow-md transition hover:-translate-y-0.5 hover:border-gold-600/65 hover:shadow-xl sm:p-7"
-          >
-            <div>
-              <div class="flex flex-wrap items-center justify-between gap-2">
-                <span class="rounded-full bg-gold-600 px-3 py-1 text-[11px] font-bold tracking-wider text-parchment-50 uppercase">
-                  Boże Narodzenie i Jasełka
-                </span>
-                <span class="text-xs font-semibold text-wine-800/75">Czas trwania: ok. 45 min</span>
-              </div>
-
-              <h3 class="mt-4 font-serif text-3xl font-bold text-wine-900">
-                ,,Pokój ludziom dobrej woli”
-              </h3>
-              <p class="mt-1 font-serif text-lg italic text-gold-600">
-                Poruszająca opowieść o zagubieniu, spotkaniu i nadziei w drodze
-              </p>
-
-              <p class="mt-3 text-sm leading-relaxed text-wine-800/90">
-                Trzech mężczyzn, trzy różne problemy i jedna niezwykła podróż. Każdy z nich zmaga się z własnymi demonami, dopóki pewnej nocy nie ukazuje im się anioł, wskazując drogę do tajemniczego celu. Wyruszają w podróż, która może odmienić ich życie i pokazać, że nawet w największym zagubieniu można odnaleźć nadzieję.
-              </p>
-
-              <dl class="mt-5 grid gap-2.5 border-t border-wine-900/10 pt-4 text-xs text-wine-900 sm:grid-cols-2">
-                <div class="rounded-xl bg-parchment-100/80 p-3">
-                  <dt class="font-bold text-wine-800/70 uppercase">Grupa docelowa</dt>
-                  <dd class="mt-0.5 font-semibold">Młodzież i dorośli</dd>
-                </div>
-                <div class="rounded-xl bg-parchment-100/80 p-3">
-                  <dt class="font-bold text-wine-800/70 uppercase">Wymagania techniczne</dt>
-                  <dd class="mt-0.5 font-semibold">Przestrzeń 4×3 m, ok. 90 minut na przygotowanie się.</dd>
-                </div>
-              </dl>
-            </div>
-
-            <div class="mt-6 flex flex-wrap items-center gap-3 pt-2">
-              <button
-                type="button"
-                onclick="openShowModal('sen')"
-                class="flex-1 rounded-xl border border-wine-900 bg-wine-900 px-4 py-2.5 text-xs font-bold text-parchment-50 transition hover:bg-wine-800 sm:text-sm"
-              >
-                Szczegóły i scenopis
-              </button>
-              <button
-                type="button"
-                onclick="inviteForShow('Miałem taki sen')"
-                class="rounded-xl border border-gold-600/50 bg-gold-400/20 px-4 py-2.5 text-xs font-bold text-wine-900 transition hover:bg-gold-400/35 sm:text-sm"
-              >
-                Zaproś ten spektakl
-              </button>
-            </div>
-          </article>
-
 
         </div>
       </div>
     </section>
-
-    
     <!-- =================================================================== -->
     <!-- 4. O TEATRZE (MISJA EWANGELIZACYJNA, HISTORIA, AKTORZY I TWÓRCY)    -->
     <!-- =================================================================== -->
