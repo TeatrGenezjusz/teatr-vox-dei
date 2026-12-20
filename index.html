@@ -524,7 +524,7 @@
               <dl class="mt-5 grid gap-2.5 border-t border-wine-900/10 pt-4 text-xs text-wine-900 sm:grid-cols-2">
                 <div class="rounded-xl bg-parchment-100/80 p-3">
                   <dt class="font-bold text-wine-800/70 uppercase">Grupa docelowa</dt>
-                  <dd class="mt-0.5 font-semibold">Rodziny z dziećmi, młodzież i dorośli</dd>
+                  <dd class="mt-0.5 font-semibold">Młodzież i dorośli</dd>
                 </div>
                 <div class="rounded-xl bg-parchment-100/80 p-3">
                   <dt class="font-bold text-wine-800/70 uppercase">Wymagania techniczne</dt>
@@ -658,11 +658,67 @@
               </button>
             </div>
           </article>
+          
+          <!-- Spektakl 5 -->
+          <article
+            data-category="boze-narodzenie"
+            class="show-card flex flex-col justify-between rounded-2xl border border-gold-500/35 bg-parchment-50 p-6 shadow-md transition hover:-translate-y-0.5 hover:border-gold-600/65 hover:shadow-xl sm:p-7"
+          >
+            <div>
+              <div class="flex flex-wrap items-center justify-between gap-2">
+                <span class="rounded-full bg-gold-600 px-3 py-1 text-[11px] font-bold tracking-wider text-parchment-50 uppercase">
+                  Boże Narodzenie i Jasełka
+                </span>
+                <span class="text-xs font-semibold text-wine-800/75">Czas trwania: ok. 45 min</span>
+              </div>
+
+              <h3 class="mt-4 font-serif text-3xl font-bold text-wine-900">
+                ,,Pokój ludziom dobrej woli”
+              </h3>
+              <p class="mt-1 font-serif text-lg italic text-gold-600">
+                Poruszająca opowieść o zagubieniu, spotkaniu i nadziei w drodze
+              </p>
+
+              <p class="mt-3 text-sm leading-relaxed text-wine-800/90">
+                Trzech mężczyzn, trzy różne problemy i jedna niezwykła podróż. Każdy z nich zmaga się z własnymi demonami, dopóki pewnej nocy nie ukazuje im się anioł, wskazując drogę do tajemniczego celu. Wyruszają w podróż, która może odmienić ich życie i pokazać, że nawet w największym zagubieniu można odnaleźć nadzieję.
+              </p>
+
+              <dl class="mt-5 grid gap-2.5 border-t border-wine-900/10 pt-4 text-xs text-wine-900 sm:grid-cols-2">
+                <div class="rounded-xl bg-parchment-100/80 p-3">
+                  <dt class="font-bold text-wine-800/70 uppercase">Grupa docelowa</dt>
+                  <dd class="mt-0.5 font-semibold">Młodzież i dorośli</dd>
+                </div>
+                <div class="rounded-xl bg-parchment-100/80 p-3">
+                  <dt class="font-bold text-wine-800/70 uppercase">Wymagania techniczne</dt>
+                  <dd class="mt-0.5 font-semibold">Przestrzeń 4×3 m, ok. 90 minut na przygotowanie się.</dd>
+                </div>
+              </dl>
+            </div>
+
+            <div class="mt-6 flex flex-wrap items-center gap-3 pt-2">
+              <button
+                type="button"
+                onclick="openShowModal('sen')"
+                class="flex-1 rounded-xl border border-wine-900 bg-wine-900 px-4 py-2.5 text-xs font-bold text-parchment-50 transition hover:bg-wine-800 sm:text-sm"
+              >
+                Szczegóły i scenopis
+              </button>
+              <button
+                type="button"
+                onclick="inviteForShow('Miałem taki sen')"
+                class="rounded-xl border border-gold-600/50 bg-gold-400/20 px-4 py-2.5 text-xs font-bold text-wine-900 transition hover:bg-gold-400/35 sm:text-sm"
+              >
+                Zaproś ten spektakl
+              </button>
+            </div>
+          </article>
+
 
         </div>
       </div>
     </section>
 
+    
     <!-- =================================================================== -->
     <!-- 4. O TEATRZE (MISJA EWANGELIZACYJNA, HISTORIA, AKTORZY I TWÓRCY)    -->
     <!-- =================================================================== -->
@@ -1696,17 +1752,18 @@
         subtitle: 'Poruszająca opowieść o zagubieniu, spotkaniu i nadziei w drodze',
         description:
           'Trzech mężczyzn, trzy różne problemy i jedna niezwykła podróż. Każdy z nich zmaga się z własnymi demonami, dopóki pewnej nocy nie ukazuje im się anioł, wskazując drogę do tajemniczego celu. Wyruszają w podróż, która może odmienić ich życie i pokazać, że nawet w największym zagubieniu można odnaleźć nadzieję.',
-        duration: 'ok. 60 minut',
-        audience: 'Rodziny z dziećmi, młodzież, seniorzy, cała wspólnota parafialna',
+        duration: 'ok. 45 minut',
+        audience: 'Młodzież, seniorzy, cała wspólnota parafialna',
         occasion: 'Adwent, okres Bożego Narodzenia, uroczystość Trzech Króli, spotkania opłatkowe',
         outline: [
-          'Prolog: Do zmiany',
-          'Sceny betlejemskie: Do zmiany',
-          'Finał: Wspólne kolędowanie i modlitwa za rodziny parafii.'
+          'AKT I: Trzy pęknięte światy – noc, w której cisza staje się głośniejsza niż słowa.',
+          'AKT II: Głos we śnie – wezwanie, które nie daje wyboru, i światło na niebie.',
+          'AKT III: Droga przez cienie – lustra przeszłości, nieoczekiwani świadkowie i cena wiary.',
+          'AKT IV: Świt, którego nikt nie planował – to, co wraca po przebudzeniu, zmienia wszystko.'
         ],
         tech: [
           'Przestrzeń gry: ok. 4 × 3 m w kościele lub w większej salce parafialnej.',
-          'Czas przygotowania: ok. 75 minut.',
+          'Czas przygotowania: ok. 90 minut.',
           'Warunki techniczne: dostosowanie do przestrzeni świątyni (do uzgodnienia z parafią).'
         ]
       },
