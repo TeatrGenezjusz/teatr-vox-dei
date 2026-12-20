@@ -1658,73 +1658,14 @@
   <!-- LEKKI VANILLA JS (MENU MOBILNE, FILTRY, MODAL, KOPIOWANIE, WEB3FORMS) -->
   <!-- ===================================================================== -->
   <script>
-    // 1. Dane szczegółowe spektakli do modala (z kolorami kategorii)
-    const modalThemeStyles = {
-      'wielki-post': {
-        bar: 'bg-purple-900',
-        badge: 'bg-purple-900 text-parchment-50',
-        accentText: 'text-purple-900',
-        border: 'border-purple-900/25',
-      },
-      'boze-narodzenie': {
-        bar: 'bg-blue-950',
-        badge: 'bg-blue-950 text-parchment-50',
-        accentText: 'text-blue-950',
-        border: 'border-blue-950/25',
-      },
-      'rekolekcje': {
-        bar: 'bg-red-900',
-        badge: 'bg-red-900 text-parchment-50',
-        accentText: 'text-red-900',
-        border: 'border-red-900/25',
-      },
+   // 1. Dane szczegółowe spektakli do modala (z kolorami kategorii)
+    const modalBadgeThemes = {
+      'boze-narodzenie': 'bg-blue-950 text-parchment-50 border border-blue-900',
+      'wielki-post':     'bg-purple-900 text-parchment-50 border border-purple-800',
+      'rekolekcje':      'bg-red-900 text-parchment-50 border border-red-800',
     };
 
     const showsCatalog = {
-      'sen': {
-        theme: 'boze-narodzenie',
-        badge: 'Boże Narodzenie i Jasełka',
-        title: '„Miałem taki sen”',
-        subtitle: 'Poruszająca opowieść o zagubieniu, spotkaniu i nadziei w drodze',
-        description:
-          'Trzech mężczyzn, trzy różne problemy i jedna niezwykła podróż. Każdy z nich zmaga się z własnymi demonami, dopóki pewnej nocy nie ukazuje im się anioł, wskazując drogę do tajemniczego celu. Wyruszają w podróż, która może odmienić ich życie i pokazać, że nawet w największym zagubieniu można odnaleźć nadzieję.',
-        duration: 'ok. 45 minut',
-        audience: 'Młodzież, seniorzy, cała wspólnota parafialna',
-        occasion: 'Adwent, okres Bożego Narodzenia, uroczystość Trzech Króli, spotkania opłatkowe',
-        outline: [
-          'AKT I: Trzy pęknięte światy – noc, w której cisza staje się głośniejsza niż słowa.',
-          'AKT II: Głos we śnie – wezwanie, które nie daje wyboru, i światło na niebie.',
-          'AKT III: Droga przez cienie – lustra przeszłości, nieoczekiwani świadkowie i cena wiary.',
-          'AKT IV: Świt, którego nikt nie planował – to, co wraca po przebudzeniu, zmienia wszystko.'
-        ],
-        tech: [
-          'Przestrzeń gry: ok. 4 × 3 m w kościele lub w większej salce parafialnej.',
-          'Czas przygotowania: ok. 90 minut.',
-          'Warunki techniczne: dostosowanie do przestrzeni świątyni (do uzgodnienia z parafią).'
-        ]
-      },
-      'pokoj-ludziom-dobrej-woli': {
-        theme: 'boze-narodzenie',
-        badge: 'Boże Narodzenie i Jasełka',
-        title: '„Pokój ludziom dobrej woli”',
-        subtitle: 'Poruszająca opowieść o zagubieniu, spotkaniu i nadziei w drodze',
-        description:
-          'Jeden wigilijny stół, sianko pod obrusem i jedno puste nakrycie – tak jak co roku. Za pozornym spokojem, pośpiechem i ekranami telefonów kryją się dawne żale, nieporozumienia i pytanie, czy w tym domu naprawdę jest miejsce na kogoś niespodziewanego. Gdy w trakcie dzielenia się opłatkiem rozlega się pukanie do drzwi, tradycja przestaje być tylko nawykiem i staje się próbą otwartości serca.',
-        duration: 'ok. 45 minut',
-        audience: 'Rodziny z dziećmi, młodzież i dorośli',
-        occasion: 'Adwent, okres Bożego Narodzenia, uroczystość Trzech Króli, spotkania opłatkowe',
-        outline: [
-          'AKT I: – Pozory, pośpiech i kłótnie przy stole, które nagle uciszają słowa Ewangelii.',
-          'AKT II: – Próg, na którym tradycja przestaje być wygodnym nawykiem.',
-          'AKT III: – Cisza, w której wychodzi na jaw to, co najtrudniej wypowiedzieć na głos.',
-          'AKT IV: – Jedno miejsce przy stole, które zmienia sens całych świąt.'
-        ],
-        tech: [
-          'Przestrzeń gry: stół, 6 krzeseł i swobodne dojście przez nawę główną (w kościele lub większej salce parafialnej).',
-          'Czas przygotowania: ok. 90 minut.',
-          'Warunki techniczne: dostosowanie do przestrzeni świątyni oraz oprawy wokalnej chóru lub scholi (do uzgodnienia z parafią).'
-        ]
-      },
       'Pasja': {
         theme: 'wielki-post',
         badge: 'Wielki Post i Pasja',
@@ -1744,6 +1685,28 @@
         tech: [
           'Przestrzeń gry: ok. 4 × 3 m przed prezbiterium lub w wyznaczonej strefie nawy.',
           'Czas przyjazdu i przygotowania: ok. 90 minut przed rozpoczęciem.',
+          'Warunki techniczne: dostosowanie do przestrzeni świątyni (do uzgodnienia z parafią).'
+        ]
+      },
+      'sen': {
+        theme: 'boze-narodzenie',
+        badge: 'Boże Narodzenie i Jasełka',
+        title: '„Miałem taki sen”',
+        subtitle: 'Poruszająca opowieść o zagubieniu, spotkaniu i nadziei w drodze',
+        description:
+          'Trzech mężczyzn, trzy różne problemy i jedna niezwykła podróż. Każdy z nich zmaga się z własnymi demonami, dopóki pewnej nocy nie ukazuje im się anioł, wskazując drogę do tajemniczego celu. Wyruszają w podróż, która może odmienić ich życie i pokazać, że nawet w największym zagubieniu można odnaleźć nadzieję.',
+        duration: 'ok. 45 minut',
+        audience: 'Młodzież, seniorzy, cała wspólnota parafialna',
+        occasion: 'Adwent, okres Bożego Narodzenia, uroczystość Trzech Króli, spotkania opłatkowe',
+        outline: [
+          'AKT I: Trzy pęknięte światy – noc, w której cisza staje się głośniejsza niż słowa.',
+          'AKT II: Głos we śnie – wezwanie, które nie daje wyboru, i światło na niebie.',
+          'AKT III: Droga przez cienie – lustra przeszłości, nieoczekiwani świadkowie i cena wiary.',
+          'AKT IV: Świt, którego nikt nie planował – to, co wraca po przebudzeniu, zmienia wszystko.'
+        ],
+        tech: [
+          'Przestrzeń gry: ok. 4 × 3 m w kościele lub w większej salce parafialnej.',
+          'Czas przygotowania: ok. 90 minut.',
           'Warunki techniczne: dostosowanie do przestrzeni świątyni (do uzgodnienia z parafią).'
         ]
       },
@@ -1789,7 +1752,30 @@
           'Warunki techniczne: dostosowanie do przestrzeni świątyni (do uzgodnienia z parafią).'
         ]
       },
+      'pokoj-ludziom-dobrej-woli': {
+        theme: 'boze-narodzenie',
+        badge: 'Boże Narodzenie i Jasełka',
+        title: '„Pokój ludziom dobrej woli”',
+        subtitle: 'Poruszająca opowieść o zagubieniu, spotkaniu i nadziei w drodze',
+        description:
+          'Jeden wigilijny stół, sianko pod obrusem i jedno puste nakrycie – tak jak co roku. Za pozornym spokojem, pośpiechem i ekranami telefonów kryją się dawne żale, nieporozumienia i pytanie, czy w tym domu naprawdę jest miejsce na kogoś niespodziewanego. Gdy w trakcie dzielenia się opłatkiem rozlega się pukanie do drzwi, tradycja przestaje być tylko nawykiem i staje się próbą otwartości serca.',
+        duration: 'ok. 45 minut',
+        audience: 'Rodziny z dziećmi, młodzież i dorośli',
+        occasion: 'Adwent, okres Bożego Narodzenia, uroczystość Trzech Króli, spotkania opłatkowe',
+        outline: [
+          'AKT I: Pozory, pośpiech i kłótnie przy stole, które nagle uciszają słowa Ewangelii.',
+          'AKT II: Próg, na którym tradycja przestaje być wygodnym nawykiem.',
+          'AKT III: Cisza, w której wychodzi na jaw to, co najtrudniej wypowiedzieć na głos.',
+          'AKT IV: Jedno miejsce przy stole, które zmienia sens całych świąt.'
+        ],
+        tech: [
+          'Przestrzeń gry: stół, 6 krzeseł i swobodne dojście przez nawę główną (w kościele lub większej salce parafialnej).',
+          'Czas przygotowania: ok. 90 minut.',
+          'Warunki techniczne: dostosowanie do przestrzeni świątyni oraz oprawy wokalnej chóru lub scholi (do uzgodnienia z parafią).'
+        ]
+      }
     };
+
     showsCatalog['pokój'] = showsCatalog['pokoj-ludziom-dobrej-woli'];
 
     // 2. Menu mobilne
